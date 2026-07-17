@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang='pt-BR'><head>
+<meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Grammar</title><link rel='stylesheet' href='../style.css'></head>
+<body><main class='page-shell'>
+<a class='back-link' href='../index.html'>← Voltar</a>
+<p class='eyebrow'>English Career Coach</p>
+<h1>📖 Grammar</h1>
+
+<section class='module-card'>
+<h2>Trilha de Gramática</h2>
+<ul>
+<li>✅ A1/A2 - Verb to Be, Present Simple, Articles</li>
+<li>⬜ B1 - Present Perfect, Past Continuous, Conditionals</li>
+<li>⬜ B2 - Passive Voice, Reported Speech, Modal Verbs</li>
+<li>⬜ C1 - Advanced Structures</li>
+</ul>
+</section>
+
+<section class='module-card'>
+<h2>Quiz rápido</h2>
+<p><strong>Complete:</strong> She ___ a contract manager.</p>
+<label><input type='radio' name='q' value='is'> is</label><br>
+<label><input type='radio' name='q' value='are'> are</label><br>
+<label><input type='radio' name='q' value='am'> am</label><br><br>
+<button class='button' onclick='check()'>Responder</button>
+<p id='result'></p>
+</section>
+
+<section class='module-card'>
+<h2>Resumo</h2>
+<table border='1' cellpadding='8' style='border-collapse:collapse;width:100%'>
+<tr><th>Tópico</th><th>Status</th></tr>
+<tr><td>Verb to Be</td><td id='s1'>Não iniciado</td></tr>
+<tr><td>Present Simple</td><td>Em breve</td></tr>
+<tr><td>Present Perfect</td><td>Em breve</td></tr>
+</table>
+</section>
+
+<script>
+function check(){
+const a=document.querySelector('input[name=q]:checked');
+if(!a){return;}
+if(a.value==='is'){
+document.getElementById('result').innerHTML='✅ Correto!';
+document.getElementById('s1').innerHTML='Concluído';
+localStorage.setItem('ecc_grammar_vtb','done');
+}else{
+document.getElementById('result').innerHTML='❌ A resposta correta é <b>is</b>.';
+}}
+if(localStorage.getItem('ecc_grammar_vtb'))document.getElementById('s1').innerHTML='Concluído';
+</script>
+</main></body></html>

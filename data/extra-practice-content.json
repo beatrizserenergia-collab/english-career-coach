@@ -1,0 +1,364 @@
+{
+  "daily": [
+    {
+      "word": "deadline",
+      "translation": "prazo final",
+      "phrase": "The deadline is next Friday.",
+      "phraseTranslation": "O prazo final é na próxima sexta-feira."
+    },
+    {
+      "word": "available",
+      "translation": "disponível",
+      "phrase": "I am available after three o'clock.",
+      "phraseTranslation": "Estou disponível depois das três horas."
+    },
+    {
+      "word": "confident",
+      "translation": "confiante",
+      "phrase": "I feel confident about the meeting.",
+      "phraseTranslation": "Eu me sinto confiante em relação à reunião."
+    },
+    {
+      "word": "receipt",
+      "translation": "recibo",
+      "phrase": "Could I have the receipt, please?",
+      "phraseTranslation": "Eu poderia receber o recibo, por favor?"
+    },
+    {
+      "word": "neighborhood",
+      "translation": "bairro",
+      "phrase": "This neighborhood is very quiet.",
+      "phraseTranslation": "Este bairro é muito tranquilo."
+    },
+    {
+      "word": "agreement",
+      "translation": "acordo",
+      "phrase": "We reached an agreement yesterday.",
+      "phraseTranslation": "Nós chegamos a um acordo ontem."
+    },
+    {
+      "word": "wildlife",
+      "translation": "vida selvagem",
+      "phrase": "The project protects local wildlife.",
+      "phraseTranslation": "O projeto protege a vida selvagem local."
+    },
+    {
+      "word": "schedule",
+      "translation": "cronograma",
+      "phrase": "The schedule was updated this morning.",
+      "phraseTranslation": "O cronograma foi atualizado esta manhã."
+    },
+    {
+      "word": "improve",
+      "translation": "melhorar",
+      "phrase": "Daily practice will improve your English.",
+      "phraseTranslation": "A prática diária melhorará seu inglês."
+    },
+    {
+      "word": "property",
+      "translation": "imóvel",
+      "phrase": "The property is located near the city center.",
+      "phraseTranslation": "O imóvel está localizado próximo ao centro da cidade."
+    },
+    {
+      "word": "meeting",
+      "translation": "reunião",
+      "phrase": "The meeting starts at nine o'clock.",
+      "phraseTranslation": "A reunião começa às nove horas."
+    },
+    {
+      "word": "careful",
+      "translation": "cuidadoso",
+      "phrase": "Please be careful with the original documents.",
+      "phraseTranslation": "Por favor, tenha cuidado com os documentos originais."
+    },
+    {
+      "word": "travel",
+      "translation": "viajar",
+      "phrase": "I often travel for work.",
+      "phraseTranslation": "Eu frequentemente viajo a trabalho."
+    },
+    {
+      "word": "decision",
+      "translation": "decisão",
+      "phrase": "We need to make a decision today.",
+      "phraseTranslation": "Precisamos tomar uma decisão hoje."
+    }
+  ],
+  "grammar": [
+    {
+      "sentence": "She ___ English every morning.",
+      "translation": "Ela estuda inglês todas as manhãs.",
+      "options": [
+        "study",
+        "studies",
+        "studying"
+      ],
+      "answer": "studies",
+      "explanations": {
+        "study": "Com “she”, o verbo recebe “-s”: studies.",
+        "studies": "Correto. No presente simples, usamos “studies” com “she”.",
+        "studying": "Seria necessário o auxiliar “is”: She is studying."
+      }
+    },
+    {
+      "sentence": "They ___ the contract yesterday.",
+      "translation": "Eles revisaram o contrato ontem.",
+      "options": [
+        "review",
+        "reviewed",
+        "reviews"
+      ],
+      "answer": "reviewed",
+      "explanations": {
+        "review": "“Yesterday” indica passado, por isso usamos “reviewed”.",
+        "reviewed": "Correto. “Reviewed” está no passado simples.",
+        "reviews": "“Reviews” é presente simples com he/she/it."
+      }
+    },
+    {
+      "sentence": "I ___ available after lunch.",
+      "translation": "Estou disponível depois do almoço.",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "am",
+      "explanations": {
+        "am": "Correto. Com “I”, usamos “am”.",
+        "is": "“Is” é usado com he, she ou it.",
+        "are": "“Are” é usado com you, we ou they."
+      }
+    },
+    {
+      "sentence": "The documents ___ on the desk.",
+      "translation": "Os documentos estão sobre a mesa.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": "are",
+      "explanations": {
+        "is": "“Documents” está no plural, então usamos “are”.",
+        "are": "Correto. “Documents” é plural.",
+        "am": "“Am” é usado apenas com “I”."
+      }
+    },
+    {
+      "sentence": "We need ___ the deadline.",
+      "translation": "Precisamos confirmar o prazo.",
+      "options": [
+        "confirm",
+        "to confirm",
+        "confirmed"
+      ],
+      "answer": "to confirm",
+      "explanations": {
+        "confirm": "Depois de “need”, neste caso usamos “to” + verbo.",
+        "to confirm": "Correto. A estrutura é “need to confirm”.",
+        "confirmed": "“Confirmed” está no passado e não completa a estrutura."
+      }
+    },
+    {
+      "sentence": "There ___ two meetings today.",
+      "translation": "Há duas reuniões hoje.",
+      "options": [
+        "is",
+        "are",
+        "am"
+      ],
+      "answer": "are",
+      "explanations": {
+        "is": "Como “two meetings” está no plural, usamos “are”.",
+        "are": "Correto. Usamos “There are” com plural.",
+        "am": "“Am” não é usado com “there”."
+      }
+    },
+    {
+      "sentence": "He ___ the email before the meeting.",
+      "translation": "Ele enviará o e-mail antes da reunião.",
+      "options": [
+        "will send",
+        "send",
+        "sending"
+      ],
+      "answer": "will send",
+      "explanations": {
+        "will send": "Correto. “Will” + verbo indica futuro.",
+        "send": "Falta um auxiliar para indicar o futuro.",
+        "sending": "Seria necessário outro verbo auxiliar."
+      }
+    }
+  ],
+  "speaking": [
+    {
+      "phrase": "I am ready for the meeting.",
+      "translation": "Estou pronta para a reunião."
+    },
+    {
+      "phrase": "Could you repeat that, please?",
+      "translation": "Você poderia repetir, por favor?"
+    },
+    {
+      "phrase": "I need more time to review the document.",
+      "translation": "Preciso de mais tempo para revisar o documento."
+    },
+    {
+      "phrase": "The project is progressing well.",
+      "translation": "O projeto está progredindo bem."
+    },
+    {
+      "phrase": "I would like to clarify one point.",
+      "translation": "Eu gostaria de esclarecer um ponto."
+    },
+    {
+      "phrase": "Where can I find this product?",
+      "translation": "Onde posso encontrar este produto?"
+    },
+    {
+      "phrase": "I feel confident about this decision.",
+      "translation": "Eu me sinto confiante sobre esta decisão."
+    },
+    {
+      "phrase": "The property is available for inspection.",
+      "translation": "O imóvel está disponível para vistoria."
+    },
+    {
+      "phrase": "Please send me the updated schedule.",
+      "translation": "Por favor, envie-me o cronograma atualizado."
+    },
+    {
+      "phrase": "I have experience in contract management.",
+      "translation": "Tenho experiência em gestão de contratos."
+    }
+  ],
+  "randomVocabulary": [
+    {
+      "word": "although",
+      "translation": "embora",
+      "example": "Although it was difficult, we finished the task."
+    },
+    {
+      "word": "accurate",
+      "translation": "preciso/exato",
+      "example": "The information must be accurate."
+    },
+    {
+      "word": "appointment",
+      "translation": "compromisso/agendamento",
+      "example": "I have an appointment at ten."
+    },
+    {
+      "word": "borrow",
+      "translation": "pegar emprestado",
+      "example": "Can I borrow your pen?"
+    },
+    {
+      "word": "challenge",
+      "translation": "desafio",
+      "example": "Learning English is a rewarding challenge."
+    },
+    {
+      "word": "crowded",
+      "translation": "lotado",
+      "example": "The supermarket is crowded today."
+    },
+    {
+      "word": "deliver",
+      "translation": "entregar",
+      "example": "We will deliver the report tomorrow."
+    },
+    {
+      "word": "environment",
+      "translation": "meio ambiente",
+      "example": "The project protects the environment."
+    },
+    {
+      "word": "familiar",
+      "translation": "familiar/conhecido",
+      "example": "This process looks familiar."
+    },
+    {
+      "word": "goal",
+      "translation": "meta",
+      "example": "My goal is to reach B2."
+    },
+    {
+      "word": "however",
+      "translation": "entretanto",
+      "example": "The clause is clear; however, it needs revision."
+    },
+    {
+      "word": "issue",
+      "translation": "questão/problema",
+      "example": "We need to resolve this issue."
+    },
+    {
+      "word": "knowledge",
+      "translation": "conhecimento",
+      "example": "She has strong legal knowledge."
+    },
+    {
+      "word": "likely",
+      "translation": "provável",
+      "example": "The meeting is likely to start late."
+    },
+    {
+      "word": "manage",
+      "translation": "gerenciar",
+      "example": "I manage several contracts."
+    },
+    {
+      "word": "notice",
+      "translation": "perceber/aviso",
+      "example": "Did you notice the change?"
+    },
+    {
+      "word": "opportunity",
+      "translation": "oportunidade",
+      "example": "This is a great opportunity."
+    },
+    {
+      "word": "provide",
+      "translation": "fornecer",
+      "example": "Please provide the required documents."
+    },
+    {
+      "word": "reliable",
+      "translation": "confiável",
+      "example": "We need reliable information."
+    },
+    {
+      "word": "requirement",
+      "translation": "requisito",
+      "example": "English is a job requirement."
+    },
+    {
+      "word": "schedule",
+      "translation": "cronograma",
+      "example": "The schedule changed yesterday."
+    },
+    {
+      "word": "throughout",
+      "translation": "ao longo de",
+      "example": "We monitored the project throughout the year."
+    },
+    {
+      "word": "unless",
+      "translation": "a menos que",
+      "example": "We cannot proceed unless the document is signed."
+    },
+    {
+      "word": "valuable",
+      "translation": "valioso",
+      "example": "Your experience is valuable."
+    },
+    {
+      "word": "whenever",
+      "translation": "sempre que",
+      "example": "Call me whenever you need help."
+    }
+  ]
+}

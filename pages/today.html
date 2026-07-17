@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plano de Hoje</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+.task{border:1px solid #ddd;border-radius:12px;padding:14px;margin:12px 0;background:#fff}
+.badge{display:inline-block;background:#eef2ff;padding:4px 10px;border-radius:999px;font-size:.85rem}
+</style>
+</head>
+<body>
+<main class="page-shell">
+<a class="back-link" href="../index.html">← Voltar</a>
+<h1>🤖 Professor Inteligente</h1>
+
+<section class="module-card">
+<h2>Plano de Hoje</h2>
+<p>O sistema monta uma rotina equilibrada entre inglês geral e inglês profissional.</p>
+</section>
+
+<div class="task">
+<span class="badge">1</span>
+<h3>Grammar (15 min)</h3>
+<p>Revise <strong>Verb to Be</strong> e complete o quiz.</p>
+</div>
+
+<div class="task">
+<span class="badge">2</span>
+<h3>Listening (15 min)</h3>
+<p>Ouça um diálogo básico em inglês.</p>
+</div>
+
+<div class="task">
+<span class="badge">3</span>
+<h3>Modo Carreira (10 min)</h3>
+<p>Aprenda cinco palavras da área imobiliária:</p>
+<ul>
+<li>Contract</li>
+<li>Landowner</li>
+<li>Property</li>
+<li>Lawyer</li>
+<li>Solar Farm</li>
+</ul>
+</div>
+
+<div class="task">
+<span class="badge">4</span>
+<h3>Speaking (10 min)</h3>
+<p>Leia em voz alta:</p>
+<blockquote>
+I am a lawyer.<br>
+This is a contract.<br>
+We work on renewable energy projects.
+</blockquote>
+</div>
+
+<div class="task">
+<label><input type="checkbox" id="done"> Concluí o plano de hoje</label>
+<p id="msg"></p>
+</div>
+
+<script>
+const c=document.getElementById('done');
+const m=document.getElementById('msg');
+c.checked=localStorage.getItem('ecc_today_done')==='1';
+function upd(){
+ if(c.checked){
+   localStorage.setItem('ecc_today_done','1');
+   m.innerHTML='🎉 Excelente! Amanhã um novo plano será sugerido.';
+ }else{
+   localStorage.removeItem('ecc_today_done');
+   m.innerHTML='';
+ }
+}
+c.onchange=upd;
+upd();
+</script>
+
+</main>
+</body>
+</html>

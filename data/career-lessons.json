@@ -1,0 +1,42 @@
+[
+  {
+    "theme": "Entrevista profissional",
+    "phrase": "I have experience in contract management and land regularization.",
+    "translation": "Tenho experiência em gestão de contratos e regularização fundiária.",
+    "prompt": "Escreva em inglês: Tenho experiência em gestão de contratos.",
+    "expected": "I have experience in contract management.",
+    "explanation": "Use “have experience in” + área de atuação. Não use “experience with” neste exercício porque estamos falando de experiência profissional em uma área."
+  },
+  {
+    "theme": "Reuniões",
+    "phrase": "Could you clarify the deadline for this deliverable?",
+    "translation": "Você poderia esclarecer o prazo para esta entrega?",
+    "prompt": "Escreva em inglês: Você poderia esclarecer o prazo?",
+    "expected": "Could you clarify the deadline?",
+    "explanation": "“Could you” deixa o pedido educado. “Deadline” significa prazo final."
+  },
+  {
+    "theme": "Contratos",
+    "phrase": "This clause should be revised before the agreement is signed.",
+    "translation": "Esta cláusula deve ser revisada antes que o acordo seja assinado.",
+    "prompt": "Escreva em inglês: Esta cláusula deve ser revisada.",
+    "expected": "This clause should be revised.",
+    "explanation": "Use “should be” + particípio passado para indicar recomendação na voz passiva."
+  },
+  {
+    "theme": "Compliance",
+    "phrase": "We need to verify whether the procedure complies with the policy.",
+    "translation": "Precisamos verificar se o procedimento está em conformidade com a política.",
+    "prompt": "Escreva em inglês: Precisamos verificar o procedimento.",
+    "expected": "We need to verify the procedure.",
+    "explanation": "“Need to” expressa necessidade. Depois dele, usamos o verbo na forma base: “verify”."
+  },
+  {
+    "theme": "Energia renovável",
+    "phrase": "The project is expected to generate clean energy for the region.",
+    "translation": "Espera-se que o projeto gere energia limpa para a região.",
+    "prompt": "Escreva em inglês: O projeto vai gerar energia limpa.",
+    "expected": "The project will generate clean energy.",
+    "explanation": "Use “will” + verbo na forma base para futuro: “will generate”."
+  }
+]

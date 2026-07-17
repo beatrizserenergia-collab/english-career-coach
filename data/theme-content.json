@@ -1,0 +1,247 @@
+{
+  "Cores": {
+    "listening": "The blue folder is on the white desk.",
+    "translation": "A pasta azul está sobre a mesa branca.",
+    "grammar": "The folders ___ blue.",
+    "grammar_options": [
+      "is",
+      "are",
+      "am"
+    ],
+    "grammar_answer": "are",
+    "vocab": [
+      {
+        "word": "blue",
+        "translation": "azul",
+        "example": "The folder is blue."
+      },
+      {
+        "word": "white",
+        "translation": "branco",
+        "example": "The desk is white."
+      },
+      {
+        "word": "color",
+        "translation": "cor",
+        "example": "What color is the document?"
+      }
+    ],
+    "speaking": "The blue folder is on the white desk.",
+    "conversation": [
+      "What color is the folder?",
+      "It is blue.",
+      "Where is it?",
+      "It is on the desk."
+    ],
+    "grammar_translation": "As pastas são azuis.",
+    "grammar_explanations": {
+      "is": "“Is” é usado com sujeito singular. Como “folders” está no plural, a forma correta é “are”.",
+      "are": "Correto. “Folders” está no plural, por isso usamos “are”.",
+      "am": "“Am” é usado apenas com o pronome “I”. Para “folders”, usamos “are”."
+    },
+    "conversation_translation": [
+      "Qual é a cor da pasta?",
+      "Ela é azul.",
+      "Onde ela está?",
+      "Ela está sobre a mesa."
+    ],
+    "speaking_translation": "A pasta azul está sobre a mesa branca.",
+    "vocabulary_translation": "azul — branco — cor"
+  },
+  "Supermercado": {
+    "listening": "I need milk, bread and fresh vegetables.",
+    "translation": "Eu preciso de leite, pão e vegetais frescos.",
+    "grammar": "How ___ is this product?",
+    "grammar_options": [
+      "many",
+      "much",
+      "some"
+    ],
+    "grammar_answer": "much",
+    "vocab": [
+      {
+        "word": "aisle",
+        "translation": "corredor de supermercado",
+        "example": "The rice is in aisle five."
+      },
+      {
+        "word": "checkout",
+        "translation": "caixa",
+        "example": "Please go to the checkout."
+      },
+      {
+        "word": "receipt",
+        "translation": "recibo",
+        "example": "Can I have the receipt?"
+      }
+    ],
+    "speaking": "Excuse me, where can I find the bread?",
+    "conversation": [
+      "Can I help you?",
+      "Yes, where is the bread?",
+      "It is in aisle three.",
+      "Thank you."
+    ],
+    "grammar_translation": "Quanto custa este produto?",
+    "grammar_explanations": {
+      "many": "“Many” é usado com substantivos contáveis no plural. Para perguntar o preço de algo, usamos “How much”.",
+      "much": "Correto. “How much” é a estrutura usada para perguntar preço.",
+      "some": "“Some” indica quantidade indefinida e não completa uma pergunta sobre preço."
+    },
+    "conversation_translation": [
+      "Posso ajudar você?",
+      "Sim, onde está o pão?",
+      "Está no corredor três.",
+      "Obrigado."
+    ],
+    "speaking_translation": "Com licença, onde posso encontrar o pão?",
+    "vocabulary_translation": "corredor de supermercado — caixa — recibo"
+  },
+  "Emoções": {
+    "listening": "She feels confident before the meeting.",
+    "translation": "Ela se sente confiante antes da reunião.",
+    "grammar": "He ___ nervous today.",
+    "grammar_options": [
+      "feel",
+      "feels",
+      "feeling"
+    ],
+    "grammar_answer": "feels",
+    "vocab": [
+      {
+        "word": "confident",
+        "translation": "confiante",
+        "example": "I feel confident in the interview."
+      },
+      {
+        "word": "worried",
+        "translation": "preocupado",
+        "example": "She is worried about the deadline."
+      },
+      {
+        "word": "excited",
+        "translation": "animado",
+        "example": "We are excited about the project."
+      }
+    ],
+    "speaking": "I feel confident and prepared.",
+    "conversation": [
+      "How are you feeling?",
+      "I feel a little nervous.",
+      "You are well prepared.",
+      "Thank you."
+    ],
+    "grammar_translation": "Ele se sente nervoso hoje.",
+    "grammar_explanations": {
+      "feel": "Com “he”, no presente simples, o verbo recebe “-s”: “feels”.",
+      "feels": "Correto. Com “he”, usamos “feels”.",
+      "feeling": "“Feeling” precisaria de um verbo auxiliar, como em “He is feeling nervous”."
+    },
+    "conversation_translation": [
+      "Como você está se sentindo?",
+      "Estou um pouco nervosa.",
+      "Você está bem preparada.",
+      "Obrigada."
+    ],
+    "speaking_translation": "Eu me sinto confiante e preparada.",
+    "vocabulary_translation": "confiante — preocupado — animado"
+  },
+  "Animais": {
+    "listening": "The dog is playing near the garden.",
+    "translation": "O cachorro está brincando perto do jardim.",
+    "grammar": "The birds ___ flying.",
+    "grammar_options": [
+      "is",
+      "are",
+      "am"
+    ],
+    "grammar_answer": "are",
+    "vocab": [
+      {
+        "word": "dog",
+        "translation": "cachorro",
+        "example": "The dog is friendly."
+      },
+      {
+        "word": "bird",
+        "translation": "pássaro",
+        "example": "The bird is flying."
+      },
+      {
+        "word": "wildlife",
+        "translation": "vida selvagem",
+        "example": "The project protects local wildlife."
+      }
+    ],
+    "speaking": "The bird is flying over the trees.",
+    "conversation": [
+      "Do you have a pet?",
+      "Yes, I have a dog.",
+      "What is its name?",
+      "Its name is Max."
+    ],
+    "grammar_translation": "Os pássaros estão voando.",
+    "grammar_explanations": {
+      "is": "“Is” é usado com sujeito singular. “Birds” está no plural.",
+      "are": "Correto. “Birds” é plural, por isso usamos “are”.",
+      "am": "“Am” é usado apenas com “I”."
+    },
+    "conversation_translation": [
+      "Você tem um animal de estimação?",
+      "Sim, eu tenho um cachorro.",
+      "Qual é o nome dele?",
+      "O nome dele é Max."
+    ],
+    "speaking_translation": "O pássaro está voando sobre as árvores.",
+    "vocabulary_translation": "cachorro — pássaro — vida selvagem"
+  },
+  "Contratos": {
+    "listening": "The parties are reviewing the contract clauses.",
+    "translation": "As partes estão revisando as cláusulas do contrato.",
+    "grammar": "The agreement ___ signed yesterday.",
+    "grammar_options": [
+      "was",
+      "were",
+      "is"
+    ],
+    "grammar_answer": "was",
+    "vocab": [
+      {
+        "word": "clause",
+        "translation": "cláusula",
+        "example": "This clause defines the deadline."
+      },
+      {
+        "word": "agreement",
+        "translation": "acordo",
+        "example": "The parties signed the agreement."
+      },
+      {
+        "word": "breach",
+        "translation": "descumprimento",
+        "example": "The delay may constitute a breach."
+      }
+    ],
+    "speaking": "We need to review the contract before signing.",
+    "conversation": [
+      "Have you reviewed the agreement?",
+      "Yes, but one clause needs revision.",
+      "Which clause?",
+      "The termination clause."
+    ],
+    "grammar_translation": "O acordo foi assinado ontem.",
+    "grammar_explanations": {
+      "was": "Correto. “Agreement” é singular e a frase está no passado.",
+      "were": "“Were” seria usado com sujeito plural.",
+      "is": "“Is” está no presente, mas “yesterday” indica passado."
+    },
+    "conversation_translation": [
+      "Você revisou o acordo?",
+      "Sim, mas uma cláusula precisa de revisão.",
+      "Qual cláusula?",
+      "A cláusula de rescisão."
+    ],
+    "speaking_translation": "Precisamos revisar o contrato antes de assinar.",
+    "vocabulary_translation": "cláusula — acordo — descumprimento"
+  }
+}

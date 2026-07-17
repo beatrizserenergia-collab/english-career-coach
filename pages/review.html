@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang='pt-BR'><head>
+<meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Review</title><link rel='stylesheet' href='../style.css'></head>
+<body><main class='page-shell'>
+<a class='back-link' href='../index.html'>← Voltar</a>
+<p class='eyebrow'>English Career Coach</p>
+<h1>🔄 Revisão Inteligente</h1>
+
+<section class='module-card'>
+<h2>Como funciona</h2>
+<p>Revise os conteúdos em intervalos crescentes para memorizar por mais tempo.</p>
+<table border='1' cellpadding='8' style='border-collapse:collapse;width:100%'>
+<tr><th>Revisão</th><th>Quando</th></tr>
+<tr><td>1ª</td><td>Hoje</td></tr>
+<tr><td>2ª</td><td>+1 dia</td></tr>
+<tr><td>3ª</td><td>+3 dias</td></tr>
+<tr><td>4ª</td><td>+7 dias</td></tr>
+<tr><td>5ª</td><td>+15 dias</td></tr>
+<tr><td>6ª</td><td>+30 dias</td></tr>
+</table>
+</section>
+
+<section class='module-card'>
+<h2>Revisões de hoje</h2>
+<label><input type='checkbox' class='rv'> Flashcards</label><br>
+<label><input type='checkbox' class='rv'> Grammar</label><br>
+<label><input type='checkbox' class='rv'> Listening</label><br>
+<label><input type='checkbox' class='rv'> Reading</label><br>
+<label><input type='checkbox' class='rv'> Speaking</label><br>
+<label><input type='checkbox' class='rv'> Writing</label>
+<p id='status'></p>
+</section>
+
+<section class='module-card'>
+<h2>Meta diária</h2>
+<progress id='bar' max='6' value='0' style='width:100%'></progress>
+<p><span id='done'>0</span>/6 revisões concluídas</p>
+</section>
+
+<script>
+const key='ecc_review_v19';
+const c=[...document.querySelectorAll('.rv')];
+const d=JSON.parse(localStorage.getItem(key)||'{}');
+function upd(){
+let n=0;
+c.forEach((x,i)=>{if(d[i]){x.checked=true;n++;}});
+bar.value=n;
+done.textContent=n;
+status.textContent=n===6?'🎉 Excelente!':'Continue revisando.';
+}
+c.forEach((x,i)=>x.onchange=()=>{
+d[i]=x.checked;
+localStorage.setItem(key,JSON.stringify(d));
+location.reload();
+});
+upd();
+</script>
+
+</main></body></html>

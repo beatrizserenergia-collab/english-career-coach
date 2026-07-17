@@ -1,0 +1,66 @@
+<!DOCTYPE html><html lang='pt-BR'><head>
+<meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Speaking</title><link rel='stylesheet' href='../style.css'>
+</head><body><main class='page-shell'>
+<a class='back-link' href='../index.html'>← Voltar</a>
+<p class='eyebrow'>English Career Coach</p>
+<h1>🗣 Speaking</h1>
+
+<section class='module-card'>
+<h2>Plano diário</h2>
+<ol>
+<li>Leia a frase em voz alta.</li>
+<li>Grave sua voz no celular.</li>
+<li>Compare com o áudio do vídeo sugerido.</li>
+<li>Repita 5 vezes.</li>
+</ol>
+</section>
+
+<section class='module-card'>
+<h2>Situações profissionais</h2>
+<ul>
+<li>👋 Self Introduction</li>
+<li>💼 Job Interview</li>
+<li>📑 Contract Meeting</li>
+<li>🏢 Real Estate Negotiation</li>
+<li>⚖ Legal Discussion</li>
+</ul>
+</section>
+
+<section class='module-card'>
+<h2>Frases para praticar</h2>
+<div id='phrases'></div>
+<button class='button' onclick='nextPhrase()'>Nova frase</button>
+</section>
+
+<section class='module-card'>
+<h2>Treino externo</h2>
+<ul>
+<li><a target='_blank' href='https://www.youtube.com/@bbclearningenglish'>BBC Learning English ↗</a></li>
+<li><a target='_blank' href='https://www.youtube.com/@SpeakEnglishWithVanessa'>Speak English With Vanessa ↗</a></li>
+<li><a target='_blank' href='https://elsaspeak.com/'>ELSA Speak ↗</a></li>
+</ul>
+</section>
+
+<script>
+const list=[
+"I work as a Legal Coordinator.",
+"I manage contracts and legal risks.",
+"We need to review this agreement.",
+"The project deadline is next week.",
+"Could you explain this clause?",
+"Let's schedule another meeting.",
+"The documents are ready for signature.",
+"I will send the revised contract today.",
+"We are analyzing the legal requirements.",
+"The client approved the proposal."
+];
+function nextPhrase(){
+const p=list[Math.floor(Math.random()*list.length)];
+document.getElementById('phrases').innerHTML='<h3>'+p+'</h3>';
+localStorage.setItem('ecc_last_phrase',p);
+}
+nextPhrase();
+</script>
+
+</main></body></html>

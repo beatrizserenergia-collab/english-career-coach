@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Writing</title><link rel="stylesheet" href="../style.css"></head>
+<body><main class="page-shell">
+<a class="back-link" href="../index.html">← Voltar</a>
+<p class="eyebrow">English Career Coach</p>
+<h1>✍️ Writing</h1>
+
+<section class="module-card">
+<h2>Missão diária</h2>
+<p>Escreva um pequeno texto em inglês usando o tema escolhido.</p>
+<select id="theme">
+<option>Professional email</option>
+<option>Contract summary</option>
+<option>Meeting update</option>
+<option>Legal opinion</option>
+<option>Property negotiation</option>
+</select>
+</section>
+
+<section class="module-card">
+<h2>Editor</h2>
+<textarea id="text" style="width:100%;height:220px;padding:12px" placeholder="Write here..."></textarea>
+<br><br>
+<button class="button" onclick="save()">Salvar rascunho</button>
+<button class="button secondary" onclick="clearDraft()">Limpar</button>
+<p id="msg"></p>
+</section>
+
+<section class="module-card">
+<h2>Expressões úteis</h2>
+<ul>
+<li>I would like to...</li>
+<li>Please find attached...</li>
+<li>According to the agreement...</li>
+<li>We would appreciate your feedback.</li>
+<li>The project is on schedule.</li>
+<li>Could you clarify this clause?</li>
+<li>Best regards,</li>
+</ul>
+</section>
+
+<section class="module-card">
+<h2>Meta</h2>
+<p>Escreva pelo menos <strong>100 palavras</strong> por dia.</p>
+<p>Palavras escritas: <span id="count">0</span></p>
+</section>
+
+<script>
+const t=document.getElementById("text");
+t.value=localStorage.getItem("ecc_writing")||"";
+count();
+function save(){
+localStorage.setItem("ecc_writing",t.value);
+document.getElementById("msg").textContent="Rascunho salvo!";
+count();
+}
+function clearDraft(){
+if(confirm("Apagar rascunho?")){
+t.value="";
+localStorage.removeItem("ecc_writing");
+count();
+}}
+function count(){
+document.getElementById("count").textContent=t.value.trim()?t.value.trim().split(/\s+/).length:0;
+}
+t.oninput=count;
+</script>
+
+</main></body></html>

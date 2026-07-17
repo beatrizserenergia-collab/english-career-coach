@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grammar Inteligente</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+.exercise{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:18px;margin:16px 0}
+.choice{display:block;width:100%;text-align:left;padding:12px;margin:8px 0;border:1px solid #cbd5e1;border-radius:10px;background:white;cursor:pointer}
+.correct{background:#ecfdf5;border-color:#16a34a}
+.wrong{background:#fef2f2;border-color:#dc2626}
+.explanation{display:none;margin-top:12px;padding:14px;background:#f8fafc;border-radius:12px;line-height:1.55}
+.explanation.show{display:block}
+</style>
+</head>
+<body>
+<main class="page-shell">
+<a class="back-link" href="../index.html">← Voltar</a>
+<h1>🧠 Grammar Inteligente</h1>
+<p>Escolha a resposta. O sistema explicará a regra, a tradução e o motivo.</p>
+<div id="exerciseList"></div>
+<section class="module-card">
+<h2>Resultado</h2>
+<p><strong><span id="score">0</span>/5</strong> respostas corretas.</p>
+<button class="button" id="reset">Refazer exercícios</button>
+</section>
+
+<script>
+const questions=[
+{q:'I ___ a lawyer.',options:['am','is','are'],correct:'am',translation:'Eu sou advogada.',rule:'Usamos am com o pronome I.',general:'I am happy. = Eu estou feliz.',career:'I am a lawyer. = Eu sou advogada.'},
+{q:'The property ___ rural.',options:['am','is','are'],correct:'is',translation:'O imóvel é rural.',rule:'Usamos is com he, she, it e substantivos no singular. “The property” equivale a “it”.',general:'The house is large. = A casa é grande.',career:'The property is rural. = O imóvel é rural.'},
+{q:'We ___ reviewing the contract.',options:['am','is','are'],correct:'are',translation:'Nós estamos revisando o contrato.',rule:'Usamos are com you, we e they.',general:'We are ready. = Nós estamos prontos.',career:'We are reviewing the contract. = Nós estamos revisando o contrato.'},
+{q:'She ___ the legal coordinator.',options:['am','is','are'],correct:'is',translation:'Ela é a coordenadora jurídica.',rule:'Usamos is com she.',general:'She is my colleague. = Ela é minha colega.',career:'She is the legal coordinator. = Ela é a coordenadora jurídica.'},
+{q:'They ___ solar projects.',options:['work on','works on','working'],correct:'work on',translation:'Eles trabalham em projetos solares.',rule:'No Present Simple, com they, usamos o verbo sem “s”.',general:'They work every day. = Eles trabalham todos os dias.',career:'They work on solar projects. = Eles trabalham em projetos solares.'}
+];
+
+const key='ecc_grammar_v114';
+let answers=JSON.parse(localStorage.getItem(key)||'{}');
+const list=document.getElementById('exerciseList');
+
+function render(){
+ list.innerHTML='';
+ questions.forEach((item,index)=>{
+   const box=document.createElement('section');
+   box.className='exercise';
+   box.innerHTML=`<h2>Questão ${index+1}</h2><p><strong>${item.q}</strong></p>`;
+   item.options.forEach(option=>{
+     const btn=document.createElement('button');
+     btn.className='choice';
+     btn.textContent=option;
+     btn.disabled=answers[index]!==undefined;
+     if(answers[index]!==undefined){
+       if(option===item.correct) btn.classList.add('correct');
+       if(option===answers[index] && option!==item.correct) btn.classList.add('wrong');
+     }
+     btn.onclick=()=>{
+       if(answers[index]!==undefined)return;
+       answers[index]=option;
+       localStorage.setItem(key,JSON.stringify(answers));
+       render();
+     };
+     box.appendChild(btn);
+   });
+
+   const exp=document.createElement('div');
+   exp.className='explanation'+(answers[index]!==undefined?' show':'');
+   if(answers[index]!==undefined){
+     const right=answers[index]===item.correct;
+     exp.innerHTML=`
+       <strong>${right?'✅ Resposta correta!':'❌ Resposta incorreta.'}</strong>
+       <p><strong>Resposta correta:</strong> ${item.correct}</p>
+       <p><strong>Tradução:</strong> ${item.translation}</p>
+       <p><strong>Por que?</strong> ${item.rule}</p>
+       <p><strong>Exemplo geral:</strong> ${item.general}</p>
+       <p><strong>Exemplo profissional:</strong> ${item.career}</p>`;
+   }
+   box.appendChild(exp);
+   list.appendChild(box);
+ });
+ updateScore();
+}
+
+function updateScore(){
+ let score=0;
+ Object.keys(answers).forEach(i=>{
+   if(questions[i] && answers[i]===questions[i].correct) score++;
+ });
+ document.getElementById('score').textContent=score;
+}
+
+document.getElementById('reset').onclick=()=>{
+ localStorage.removeItem(key);
+ answers={};
+ render();
+};
+
+render();
+</script>
+</main>
+</body>
+</html>

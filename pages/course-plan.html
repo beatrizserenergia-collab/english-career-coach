@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Plano de aulas</title><link rel="stylesheet" href="../style.css"></head><body><header class="site-header"><div class="header-inner"><a class="brand-wrap" href="../index.html"><strong>English Career Coach</strong><small>Professor Inteligente</small></a><nav class="top-nav"><a class="" href="../index.html">Início</a><a class="" href="course-calendar.html">Calendário</a><a class="" href="progress.html">Progresso</a><a class="" href="practice.html">Prática extra</a><a class="active" href="course-plan.html">Plano de aulas</a></nav></div></header>
+<main class="page"><section class="panel"><p class="eyebrow">Visão completa</p><h1>Planejamento temático até junho de 2027</h1><p class="muted">O curso combina inglês cotidiano e profissional. Os temas básicos — emoções, cores, animais, supermercado, casa, viagens e outros — aparecem antes dos módulos avançados de carreira.</p></section>
+<section class="plan-months" id="months">
+<section class="plan-month">
+<p class="eyebrow">Sincronização total</p>
+<h2>Uma aula completa por data</h2>
+<p class="muted">Cada dia possui conteúdo próprio. Tema, Listening, Grammar, Vocabulary, Speaking, Conversation e Review são gerados a partir do mesmo assunto e do mesmo nível.</p>
+</section>
+
+<section class="plan-month">
+<p class="eyebrow">Progressão obrigatória</p>
+<h2>Evolução de dificuldade</h2>
+<div class="topic-chips">
+<span class="topic-chip">Jul–Set: A1</span>
+<span class="topic-chip">Out–Dez: A2</span>
+<span class="topic-chip">Jan–Mar: B1</span>
+<span class="topic-chip">Abr–Jun: B2</span>
+</div>
+<p class="muted">O tamanho das frases, a velocidade do áudio, a gramática e o grau de semelhança das alternativas aumentam conforme o calendário.</p>
+</section>
+
+<section class="plan-month">
+<p class="eyebrow">Temas distribuídos no calendário</p>
+<h2>Carreira e inglês profissional</h2>
+<p><strong>Esses temas aparecem em dias específicos dentro da sequência normal do curso e usam a mesma aula guiada.</strong></p>
+<div class="topic-chips">
+<span class="topic-chip">Entrevistas</span>
+<span class="topic-chip">Reuniões profissionais</span>
+<span class="topic-chip">Contratos</span>
+<span class="topic-chip">Compliance</span>
+<span class="topic-chip">Energia renovável</span>
+<span class="topic-chip">Regularização fundiária</span>
+<span class="topic-chip">E-mails profissionais</span>
+<span class="topic-chip">Negociação</span>
+</div>
+</section>
+
+<section class="plan-month">
+<p class="eyebrow">Integração no cronograma</p>
+<h2>Temas de carreira integrados</h2>
+<p><strong>Os temas de carreira aparecem dentro do calendário geral como qualquer outro tema do curso, usando a mesma aula guiada.</strong></p>
+<div class="topic-chips">
+<span class="topic-chip">Entrevistas</span><span class="topic-chip">Reuniões</span><span class="topic-chip">Contratos</span><span class="topic-chip">Compliance</span><span class="topic-chip">Energia renovável</span><span class="topic-chip">Regularização fundiária</span><span class="topic-chip">E-mails</span><span class="topic-chip">Negociação</span>
+</div>
+</section>
+</section></main><script>
+const PLAN=[["Julho 2026", "Fundamentos e apresentação pessoal", ["Saudações", "Alfabeto e sons", "Números", "Cores", "Objetos do cotidiano", "Verbo to be"]], ["Agosto 2026", "Casa, família e rotina", ["Família", "Casa e móveis", "Rotina diária", "Horários", "Dias da semana", "Presente simples"]], ["Setembro 2026", "Comida e vida prática", ["Supermercado", "Alimentos e bebidas", "Restaurante", "Dinheiro e preços", "Quantidades", "There is / There are"]], ["Outubro 2026", "Pessoas, emoções e saúde", ["Emoções", "Personalidade", "Corpo humano", "Saúde e bem-estar", "Roupas", "Adjetivos"]], ["Novembro 2026", "Cidade, transporte e viagens", ["Lugares da cidade", "Como pedir direções", "Transporte", "Aeroporto", "Hotel", "Preposições de lugar"]], ["Dezembro 2026", "Lazer, cultura e comunicação", ["Hobbies", "Filmes e música", "Animais", "Natureza", "Festas e celebrações", "Presente contínuo"]], ["Janeiro 2027", "Passado e experiências", ["Férias", "Histórias pessoais", "Eventos passados", "Biografias", "Passado simples", "Verbos irregulares"]], ["Fevereiro 2027", "Trabalho e ambiente profissional", ["Profissões", "Escritório", "Reuniões", "E-mails", "Telefonemas", "Inglês corporativo"]], ["Março 2027", "Imóveis, contratos e energia", ["Imóveis", "Documentos", "Contratos", "Regularização fundiária", "Energia renovável", "Vocabulário jurídico"]], ["Abril 2027", "Opiniões e solução de problemas", ["Concordar e discordar", "Tomada de decisão", "Problemas e soluções", "Comparações", "Modais", "Condicionais"]], ["Maio 2027", "Carreira internacional", ["Currículo", "LinkedIn", "Entrevistas", "Apresentações", "Negociação", "Networking"]], ["Junho 2027", "Consolidação B2 e simulações", ["Conversação longa", "Reuniões simuladas", "Entrevistas completas", "Apresentações profissionais", "Revisão geral", "Avaliação final"]]];const box=document.getElementById('months');PLAN.forEach((m,i)=>{const section=document.createElement('section');section.className='plan-month';section.innerHTML=`<p class="eyebrow">Fase ${i+1} de ${PLAN.length}</p><h2>${m[0]}</h2><p><strong>${m[1]}</strong></p><div class="topic-chips">${m[2].map(t=>`<span class="topic-chip">${t}</span>`).join('')}</div>`;box.appendChild(section)});
+</script></body></html>

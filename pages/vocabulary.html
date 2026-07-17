@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang='pt-BR'><head>
+<meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Vocabulário</title><link rel='stylesheet' href='../style.css'>
+<style>.card{border:1px solid #ddd;border-radius:12px;padding:14px;margin:10px 0;background:#fff}
+.learned-label{display:block;margin-top:10px}
+</style>
+</head><body><main class='page-shell'>
+<a class='back-link' href='../index.html'>← Voltar</a>
+<h1>📚 Banco de Vocabulário</h1>
+<p>Esta é a primeira versão do banco de palavras. Nas próximas versões ele crescerá até milhares de termos.</p>
+<div id='list'></div>
+<script>
+const learnedKey='ecc_vocab_learned_v114';
+const learned=JSON.parse(localStorage.getItem(learnedKey)||'{}');
+
+fetch('../data/vocabulary.json')
+.then(r=>r.json())
+.then(items=>{
+ const div=document.getElementById('list');
+ items.forEach(v=>{
+   div.innerHTML+=`
+   <div class="card">
+   <h3>${v.english}</h3>
+   <strong>${v.portuguese}</strong><br>
+   Categoria: ${v.category}<br><br>
+   <em>${v.example}</em>
+<label class="learned-label">
+<input type="checkbox" data-word="${v.english}" ${learned[v.english]?'checked':''}>
+Aprendi esta palavra
+</label>
+   </div>`;
+ });
+ document.querySelectorAll('[data-word]').forEach(box=>{
+   box.onchange=()=>{
+     learned[box.dataset.word]=box.checked;
+     localStorage.setItem(learnedKey,JSON.stringify(learned));
+   };
+ });
+});
+</script>
+</main></body></html>

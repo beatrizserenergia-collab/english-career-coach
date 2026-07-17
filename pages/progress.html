@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Progresso</title><link rel="stylesheet" href="../style.css"></head><body><header class="site-header"><div class="header-inner"><a class="brand-wrap" href="../index.html"><strong>English Career Coach</strong><small>Professor Inteligente</small></a><nav class="top-nav"><a href="../index.html">Início</a><a href="course-calendar.html">Calendário</a><a class="active" href="progress.html">Progresso</a><a href="practice.html">Prática extra</a><a href="course-plan.html">Plano de aulas</a></nav></div></header><main class="page">
+<section class="panel"><p class="eyebrow">Painel integrado</p><h1>Seu progresso</h1><p class="muted">Este painel usa o mesmo registro do Professor Inteligente, do calendário e da página inicial.</p></section>
+<section class="metrics"><div class="metric"><span>Dias concluídos</span><strong id="days">0</strong></div><div class="metric"><span>Sequência atual</span><strong id="streak">0</strong></div><div class="metric"><span>Curso concluído</span><strong id="percent">0%</strong></div><a class="metric" href="vocabulary-history.html"><span>Palavras aprendidas</span><strong id="vocab">0</strong></a></section>
+<section class="panel"><div class="section-title"><div><p class="eyebrow">Aula recomendada</p><h2 id="lessonTitle">Carregando...</h2></div><a class="button" id="lessonLink">Abrir aula</a></div><div class="progress-track"><div class="progress-bar" id="lessonBar"></div></div><p class="muted" id="lessonText"></p></section>
+<section class="panel"><p class="eyebrow">Habilidades</p><h2>Atividades registradas</h2><div class="skill-list" id="skills"></div></section>
+<section class="panel"><p class="eyebrow">Últimos dias</p><h2>Histórico recente</h2><p class="muted">Use “Excluir e refazer” para remover a conclusão do dia e liberar novamente a aula.</p><div id="recentDays"></div></section><section class="panel"><p class="eyebrow">Diagnóstico</p><h2>Professor Inteligente</h2><div class="teacher-insight" id="adaptiveInsight"></div><p><a href="reviews.html">Abrir revisões e histórico de erros →</a></p></section></main>
+<script src="../app-state.js"></script><script>
+const labels={listening:'Listening',grammar:'Grammar',vocabulary:'Vocabulary',speaking:'Speaking',flashcards:'Revisão'};
+function render(){
+ const stats=ECC.stats(),state=stats.state,date=ECC.recommendedLessonDate(),lesson=ECC.getLesson(date),done=lesson.completedSteps.length,pct=lesson.completed?100:Math.round(done/5*100);
+ days.textContent=stats.completedDays;streak.textContent=state.streak;percent.textContent=stats.percent+'%';vocab.textContent=(state.vocabularyHistory||[]).length;
+ lessonTitle.textContent=new Date(date+'T12:00:00').toLocaleDateString('pt-BR',{weekday:'long',day:'2-digit',month:'long'});
+ lessonLink.href='daily-lesson.html?date='+date;lessonBar.style.width=pct+'%';lessonText.textContent=done+' de 5 etapas concluídas';
+ skills.innerHTML='';Object.entries(labels).forEach(([key,label])=>{const item=state.skills[key]||{completed:0};skills.innerHTML+=`<div class="skill-row"><strong>${label}</strong><div class="bar"><i style="width:${Math.min(100,item.completed*10)}%"></i></div><span>${item.completed}</span></div>`});
+ const dates=Object.keys(state.completedDays).sort().reverse().slice(0,10);recentDays.innerHTML=dates.length?dates.map(d=>`<div class="today-step done"><span>✅</span><div><strong>${new Date(d+'T12:00:00').toLocaleDateString('pt-BR',{day:'2-digit',month:'long',year:'numeric'})}</strong><div class="muted">${state.completedDays[d].completedSteps} etapas registradas</div></div><button class="button secondary reset-day" data-date="${d}">Excluir e refazer</button></div>`).join(''):'<p class="muted">Nenhuma aula concluída ainda.</p>';
+ document.querySelectorAll('.reset-day').forEach(btn=>btn.onclick=()=>{
+   const date=btn.dataset.date;
+   const label=new Date(date+'T12:00:00').toLocaleDateString('pt-BR');
+   if(confirm('Deseja excluir o progresso de '+label+' e liberar esta aula para refazer?')){
+     ECC.resetDay(date);
+     render();
+   }
+ });
+}
+adaptiveInsight.textContent=ECC.adaptiveMessage();window.addEventListener('ecc-state-updated',()=>{adaptiveInsight.textContent=ECC.adaptiveMessage();render()});window.addEventListener('storage',render);render();
+</script></body></html>

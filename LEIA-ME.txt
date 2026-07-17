@@ -1,0 +1,258 @@
+V1.5
+Novo módulo Reading com trilhas, links e checklist.
+
+V1.6
+- Novo módulo Speaking.
+- 10 frases profissionais.
+- Situações de entrevista.
+- Treino guiado.
+
+V1.7
+- Novo módulo Writing.
+- Editor com salvamento automático.
+- Contador de palavras.
+- Temas profissionais.
+
+V1.8
+- Módulo Grammar.
+- Primeira trilha.
+- Quiz.
+
+V1.9
+- Revisão inteligente.
+- Checklist diário.
+- Barra de progresso.
+
+V1.10
+- Novo Modo Carreira.
+- Integra inglês básico com exemplos da advocacia imobiliária e energia renovável.
+
+V1.11
+- Linha do tempo completa até junho de 2027.
+- Quatro fases: A1, A2, B1 e B2.
+- Integra inglês geral e inglês profissional.
+- Rotina semanal recomendada.
+- Progresso salvo no navegador.
+
+V1.12
+- Professor Inteligente.
+- Plano diário de estudos.
+- Integra inglês geral e profissional.
+
+V1.13
+- Banco inicial de vocabulário.
+- Categorias: Geral, Trabalho, Jurídico, Imobiliário e Energia.
+- Estrutura preparada para expansão.
+
+
+V1.14 COMPLETA
+- Criada diretamente a partir da V1.13.
+- Mantém os módulos anteriores.
+- Novo dashboard com XP, dias estudados, sequência e nível.
+- Grammar Inteligente com cinco exercícios e explicações.
+- Speaking com microfone, áudio, comparação e histórico.
+- Conversações guiadas do cotidiano e da carreira.
+- Vocabulário com opção de marcar palavras aprendidas.
+- Progresso salvo automaticamente no navegador.
+- Uso recomendado no Google Chrome para o microfone.
+
+
+V1.15
+- Criada diretamente a partir da V1.14.
+- Novo Professor Inteligente dentro da aula diária.
+- Fluxo automático entre Listening, Grammar, Vocabulary, Speaking e Flashcards/Revisão.
+- Ao concluir uma atividade, a próxima etapa abre automaticamente.
+- Botão para continuar imediatamente, sem esperar.
+- Tradução exibida somente em texto.
+- O áudio reproduz somente palavras e frases em inglês.
+- Pronúncia configurada para inglês dos Estados Unidos (en-US).
+- Dois modos de áudio: velocidade normal e lenta.
+- Aula concluída registra 80 XP e o dia de estudo.
+- Progresso da aula salvo no navegador.
+- Recomendado abrir no Google Chrome para usar o microfone.
+
+
+V1.16
+- Corrigido o erro “Não foi possível carregar a aula”.
+- O plano diário agora fica incorporado diretamente na página, funcionando ao abrir o index.html no computador.
+- Novo calendário completo do curso, de 17/07/2026 até 30/06/2027.
+- Cada dia mostra tema, tempo estimado e atividades programadas.
+- O calendário identifica a aula concluída e oferece acesso à aula guiada.
+
+
+V1.17
+- Layout reorganizado para condução pelo Professor Inteligente.
+- Tela inicial com uma única ação principal: começar ou continuar a aula.
+- Removidas marcações manuais de concluído da página inicial.
+- Um único estado central integra aula, calendário, progresso, XP, sequência e atividades do dia.
+- Calendário substitui o cronograma semanal na tela inicial.
+- A conclusão da aula atualiza todas as telas automaticamente.
+- Módulos individuais foram movidos para Prática extra.
+
+
+V1.18
+- Prática extra com recomendações que mudam diariamente.
+- Nova segunda tarefa para estudar enquanto trabalha ou dirige.
+- Links externos gratuitos para VOA Learning English, BBC Learning English, Easy English e TED Talks Daily.
+- Modo dirigir somente com áudio e orientação de segurança.
+- Flashcards totalmente reorganizados visualmente.
+- Nova aba Plano de aulas com todos os temas até junho de 2027.
+- Inclusão de temas cotidianos: emoções, cores, animais, supermercado, casa, viagens e outros.
+- Após concluir uma aula, é possível iniciar imediatamente a aula seguinte.
+- Aulas futuras possuem data própria e atualizam calendário, XP, progresso e atividades.
+- Calendário permite abrir qualquer aula do período.
+
+
+V1.19
+- Painel integrado reconstruído e sincronizado com o registro central.
+- XP removido de toda a aplicação.
+- Flashcards com microfone e avaliação aproximada da pronúncia.
+- Histórico permanente de vocabulário restaurado.
+- Pesquisa, filtro por tema, data de aprendizagem e áudio no histórico.
+- Migração automática dos dados salvos nas versões V1.18 e V1.17.
+
+
+V1.20
+- Adicionado botão “Etapa anterior” durante a aula guiada.
+- Voltar não apaga as etapas já concluídas.
+- Painel de progresso agora permite excluir um dia concluído.
+- Ao excluir, o dia volta a ficar disponível para refazer.
+- Calendário, sequência, habilidades e progresso geral são recalculados após a exclusão.
+
+
+V1.21
+- Corrigido o erro que impedia o carregamento do conteúdo da aula na V1.20.
+- Mantido o botão “Etapa anterior”.
+- Mantida a opção “Excluir e refazer” no painel de progresso.
+- Scripts da aula e do painel validados antes da geração do arquivo.
+
+
+V2.0
+- Passagem automática entre etapas removida. O aluno decide quando continuar.
+- Aulas organizadas por tema único e imersivo.
+- Professor adaptativo com diagnóstico de habilidade fraca.
+- Histórico de erros por habilidade.
+- Repetição espaçada em 1, 3, 7, 15, 30, 60, 90 e 180 dias.
+- Painel com dias, curso, vocabulário, revisões, erros e tempo estudado.
+- Conversation adicionada ao fluxo principal.
+- Modo Carreira com 12 áreas profissionais.
+- Modo Netflix integrado à página inicial.
+- Dados antigos migrados automaticamente.
+
+
+V2.1
+- Grammar agora mostra a resposta correta e explica por que a alternativa escolhida está errada.
+- Tradução de Grammar corrigida: mostra a tradução real da frase.
+- Aviso “Sem avanço automático” removido.
+- Modo Carreira transformado em programa guiado de fim de semana.
+- Aula de carreira com áudio normal e lento, tradução, escrita e correção explicada.
+- Reconhecimento de voz incluído na aula de carreira.
+- Aos sábados e domingos, a página inicial recomenda o Professor de Carreira.
+- Prática extra diária agora muda palavras e frases automaticamente todos os dias.
+
+
+V2.2
+- Corrigidas as traduções de Conversation, Speaking, Vocabulary e Review.
+- Conversation agora mostra a tradução linha por linha do diálogo.
+- Removidos textos genéricos usados como tradução.
+- Modo Carreira restaurado no menu principal e nas páginas internas.
+- Adicionado botão visível de acesso ao Modo Carreira na página inicial.
+- Mantido o Professor de Carreira para fins de semana.
+
+
+V2.3
+- Aula guiada reconstruída para corrigir traduções em todas as etapas.
+- Cada resposta incorreta mostra a regra e o motivo específico.
+- Vocabulary pergunta a posição correta da palavra na ordem apresentada.
+- Conversation permite selecionar, ouvir e falar cada linha com microfone.
+- Todas as etapas possuem áudio da frase e das palavras separadamente.
+- Review orienta ouvir, falar, recordar e confirmar.
+- Temas de carreira integrados ao calendário geral nos sábados e domingos.
+- Scripts de todas as páginas validados antes da geração.
+
+
+V2.4
+- Conversation simplificada: sem tradução visível ao abrir e sem áudio linha por linha.
+- Conversation mantém áudio do texto completo, áudio por palavra e tradução somente sob demanda.
+- Botão de voltar recebeu cor e estilo próprios.
+- Vocabulary agora testa o significado em inglês/português, não a posição das palavras.
+- Pronúncia da Conversation recebeu feedback mais claro.
+- Modo Carreira separado removido.
+- Temas de carreira permanecem integrados ao cronograma geral como temas normais da aula guiada.
+
+
+V2.5
+- Corrigidas alterações que não haviam sido aplicadas na V2.4.
+- Vocabulary agora testa tradução e significado.
+- Conversation não mostra tradução automaticamente nem possui áudio linha por linha.
+- Conversation mantém áudio do texto completo, áudio por palavra e microfone.
+- Feedback de pronúncia da Conversation aprimorado.
+- Botão de voltar visualmente diferenciado.
+- Removidos links e páginas do Modo Carreira separado.
+- Carreira permanece somente como tema dentro do calendário geral.
+- Validação automática confirmou a ausência dos trechos antigos.
+
+
+V2.6
+- Listening recebeu alternativas incorretas mais plausíveis e próximas da tradução correta.
+- Áudio da Grammar lê a frase completa com a resposta correta no lugar da lacuna.
+- Adicionado botão “Parar áudio” em todas as etapas.
+- O áudio também é interrompido ao avançar ou voltar de etapa.
+- 100 dias do calendário foram configurados com temas de carreira.
+- Plano de aulas mostra explicitamente os temas profissionais integrados.
+- Calendário, página inicial e aula guiada foram atualizados com o mesmo cronograma.
+
+
+V2.7 — Prática extra
+- Palavra e frase do dia aparecem diretamente, com tradução e áudio.
+- Revisão usa apenas palavras registradas nas aulas já estudadas.
+- Grammar recebe uma questão diferente por dia.
+- Speaking recebe uma frase diferente por dia, com microfone.
+- Flashcards livres recebem sete palavras aleatórias novas por dia.
+- Conversação guiada removida da Prática extra.
+- Adicionado acesso direto ao ChatGPT para conversação com IA e histórico da conta.
+
+
+Validação final V3.0
+- Mais de 300 aulas diárias verificadas.
+- Tema e conteúdo completos por data.
+- Listening com três alternativas semanticamente próximas.
+- Progressão A1, A2, B1 e B2 confirmada.
+- Conversa fixa do ChatGPT configurável.
+- JavaScript de todas as páginas validado.
+
+
+V4.0 — Correção integral de sincronização
+- 349 aulas diárias reconstruídas.
+- Cada data possui conteúdo completo e coerente com o tema.
+- Eliminado o sistema de fallback para outros temas.
+- Tema, Listening, Grammar, Vocabulary, Speaking, Conversation e Review compartilham o mesmo vocabulário-base.
+- Calendário, página inicial e aula guiada usam o mesmo arquivo de planejamento.
+- Progressão A1, A2, B1 e B2 mantida.
+- Datas 18/07/2026 e 25/07/2026 verificadas especificamente.
+- JavaScript de todas as páginas validado.
+
+
+V4.1
+- Removida a estrutura repetitiva “The ... is important in this lesson”.
+- As 349 aulas agora possuem frases de Listening distintas.
+- Cada tema usa frases naturais, contextos e momentos diferentes.
+- Grammar alterna estruturas adequadas aos níveis A1, A2, B1 e B2.
+- Todo o restante da V4.0 foi preservado.
+
+
+V4.2
+- Removidas palavras em português de Speaking, Vocabulary e Conversation em inglês.
+- Grammar passou a usar diretamente a frase de Listening do mesmo dia.
+- Traduções de Listening e Grammar correspondem ao texto exibido.
+- Vocabulary possui exemplos em inglês e tradução separada.
+- Conversation possui quatro linhas em inglês e quatro traduções correspondentes.
+- As 349 aulas foram validadas quanto à separação dos idiomas.
+
+
+V4.3
+- Grammar agora explica especificamente por que cada alternativa errada está incorreta.
+- As justificativas indicam concordância, tempo verbal, artigo, modal ou estrutura condicional aplicável.
+- A nova chave de armazenamento começa o curso totalmente do zero.
+- Nenhum progresso, aula concluída, habilidade ou histórico das versões anteriores é importado.
+- Todo o conteúdo da V4.2 foi preservado.

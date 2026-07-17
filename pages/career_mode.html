@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Modo Carreira</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main class="page-shell">
+<a class="back-link" href="../index.html">← Voltar</a>
+<h1>🎯 Modo Carreira</h1>
+
+<section class="module-card">
+<h2>Como estudar</h2>
+<p>Você aprenderá primeiro o inglês geral e, logo em seguida, verá a mesma estrutura aplicada ao seu trabalho.</p>
+</section>
+
+<section class="module-card">
+<h2>Inglês Geral (80%)</h2>
+<ul>
+<li>✅ Cumprimentos</li>
+<li>✅ Verb to Be</li>
+<li>✅ Pronomes</li>
+<li>⬜ Perguntas</li>
+<li>⬜ Present Simple</li>
+</ul>
+</section>
+
+<section class="module-card">
+<h2>Aplicação Profissional (20%)</h2>
+<table border="1" cellpadding="8" style="border-collapse:collapse;width:100%">
+<tr><th>Gramática</th><th>Exemplo profissional</th></tr>
+<tr><td>This is...</td><td>This is a contract.</td></tr>
+<tr><td>This is...</td><td>This is a landowner.</td></tr>
+<tr><td>This is...</td><td>This is a solar farm.</td></tr>
+<tr><td>I am...</td><td>I am a lawyer.</td></tr>
+<tr><td>I work...</td><td>I work on renewable energy projects.</td></tr>
+</table>
+</section>
+
+<section class="module-card">
+<h2>Vocabulário da Semana</h2>
+<ul>
+<li>Contract — Contrato</li>
+<li>Landowner — Proprietário rural</li>
+<li>Lease Agreement — Contrato de arrendamento</li>
+<li>Solar Farm — Parque solar</li>
+<li>Lawyer — Advogado(a)</li>
+</ul>
+<button onclick="mark()">Concluir</button>
+<p id="ok"></p>
+</section>
+
+<script>
+function mark(){
+ localStorage.setItem("ecc_career_week1","done");
+ document.getElementById("ok").innerHTML="✅ Semana concluída!";
+}
+if(localStorage.getItem("ecc_career_week1")){
+ document.getElementById("ok").innerHTML="✅ Semana concluída!";
+}
+</script>
+</main>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Speaking com Microfone</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+.panel{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:18px;margin:16px 0}
+.target{font-size:1.3rem;font-weight:700;background:#eef2ff;padding:14px;border-radius:12px;margin:12px 0}
+.controls{display:flex;gap:10px;flex-wrap:wrap}
+.result{background:#f8fafc;border-radius:12px;padding:14px;margin-top:14px}
+.good{background:#dcfce7;padding:2px 5px;border-radius:4px}
+.missing{background:#fee2e2;padding:2px 5px;border-radius:4px}
+.notice{background:#fffbeb;border-left:4px solid #f59e0b;padding:14px;border-radius:10px}
+select{width:100%;max-width:600px;padding:10px;border-radius:10px}
+</style>
+</head>
+<body>
+<main class="page-shell">
+<a class="back-link" href="../index.html">← Voltar</a>
+<h1>🎤 Speaking com Microfone</h1>
+
+<div class="notice">
+Use preferencialmente o Google Chrome e permita o acesso ao microfone.
+A pontuação mostra se o navegador entendeu as palavras; não é uma avaliação fonética completa.
+</div>
+
+<section class="panel">
+<select id="sentence">
+<option>I am a lawyer.</option>
+<option>This is a contract.</option>
+<option>The property is rural.</option>
+<option>We work on renewable energy projects.</option>
+<option>The landowner signed the agreement.</option>
+<option>I review contracts and property documents.</option>
+</select>
+
+<div class="target" id="target">I am a lawyer.</div>
+
+<div class="controls">
+<button class="button" id="listen">🔊 Ouvir</button>
+<button class="button" id="speak">🎙️ Falar agora</button>
+<button class="button" id="again">🔁 Tentar novamente</button>
+</div>
+
+<p id="status">Escolha uma frase e clique em “Falar agora”.</p>
+
+<div class="result">
+<p><strong>O navegador entendeu:</strong></p>
+<p id="heard">—</p>
+<p><strong>Comparação:</strong></p>
+<p id="comparison">—</p>
+<p><strong>Pontuação aproximada:</strong></p>
+<p id="score">—</p>
+</div>
+</section>
+
+<section class="panel">
+<h2>Histórico recente</h2>
+<div id="history">Nenhuma tentativa registrada.</div>
+</section>
+
+<script>
+const sentence=document.getElementById('sentence');
+const target=document.getElementById('target');
+const heard=document.getElementById('heard');
+const comparison=document.getElementById('comparison');
+const score=document.getElementById('score');
+const status=document.getElementById('status');
+const historyKey='ecc_speaking_history_v114';
+
+function normalize(t){
+ return t.toLowerCase().replace(/[.,!?;:]/g,'').replace(/\s+/g,' ').trim();
+}
+
+function compare(expected,spoken){
+ const e=normalize(expected).split(' ');
+ const s=normalize(spoken).split(' ');
+ let hits=0;
+ const html=e.map(w=>{
+   if(s.includes(w)){hits++;return `<span class="good">${w}</span>`}
+   return `<span class="missing">${w}</span>`;
+ }).join(' ');
+ return {html,pct:Math.round(hits/e.length*100)};
+}
+
+function loadHistory(){
+ const h=JSON.parse(localStorage.getItem(historyKey)||'[]');
+ document.getElementById('history').innerHTML=h.length
+ ? h.slice(-5).reverse().map(x=>`<p><strong>${x.sentence}</strong><br>${x.spoken}<br>${x.score}%</p>`).join('')
+ : 'Nenhuma tentativa registrada.';
+}
+
+function reset(){
+ heard.textContent='—';
+ comparison.textContent='—';
+ score.textContent='—';
+ status.textContent='Escolha uma frase e clique em “Falar agora”.';
+}
+
+sentence.onchange=()=>{target.textContent=sentence.value;reset()};
+
+document.getElementById('listen').onclick=()=>{
+ if(!('speechSynthesis' in window)){
+   alert('Seu navegador não oferece leitura em voz alta.');
+   return;
+ }
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(target.textContent);
+ u.lang='en-US';
+ u.rate=.82;
+ speechSynthesis.speak(u);
+};
+
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+let recognition=null;
+
+if(SR){
+ recognition=new SR();
+ recognition.lang='en-US';
+ recognition.interimResults=false;
+ recognition.maxAlternatives=1;
+
+ recognition.onstart=()=>status.textContent='Ouvindo... fale agora.';
+ recognition.onerror=()=>status.textContent='Não foi possível reconhecer. Verifique o microfone.';
+ recognition.onresult=e=>{
+   const spoken=e.results[0][0].transcript;
+   const r=compare(target.textContent,spoken);
+   heard.textContent=spoken;
+   comparison.innerHTML=r.html;
+   score.textContent=r.pct+'% de correspondência';
+
+   const h=JSON.parse(localStorage.getItem(historyKey)||'[]');
+   h.push({sentence:target.textContent,spoken,score:r.pct,date:new Date().toISOString()});
+   localStorage.setItem(historyKey,JSON.stringify(h.slice(-20)));
+   loadHistory();
+
+   status.textContent=r.pct>=90
+     ? 'Excelente! A frase foi reconhecida com clareza.'
+     : r.pct>=70
+     ? 'Muito bom. Repita as palavras em vermelho.'
+     : 'Ouça novamente e fale mais devagar.';
+ };
+}
+
+document.getElementById('speak').onclick=()=>{
+ if(!recognition){
+   alert('Abra o sistema no Google Chrome para usar o reconhecimento de voz.');
+   return;
+ }
+ reset();
+ try{recognition.start()}catch(e){status.textContent='Aguarde um instante e tente novamente.'}
+};
+
+document.getElementById('again').onclick=reset;
+loadHistory();
+</script>
+</main>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Inglês em segundo plano</title><link rel="stylesheet" href="../style.css"></head><body><header class="site-header"><div class="header-inner"><a class="brand-wrap" href="../index.html"><strong>English Career Coach</strong><small>Professor Inteligente</small></a><nav class="top-nav"><a class="" href="../index.html">Início</a><a class="" href="course-calendar.html">Calendário</a><a class="" href="progress.html">Progresso</a><a class="" href="practice.html">Prática extra</a><a class="" href="course-plan.html">Plano de aulas</a></nav></div></header>
+<main class="page"><section class="panel"><p class="eyebrow">Segunda tarefa opcional</p><h1 id="modeTitle"></h1><p class="muted" id="modeText"></p></section>
+<section class="panel"><p class="eyebrow">Seleção diária</p><h2 id="recommendationTitle"></h2><div class="resource-list" id="resources"></div></section>
+<section class="panel"><h2>Como usar</h2><ol id="instructions"></ol></section></main>
+<script src="../app-state.js"></script><script>
+const mode=new URLSearchParams(location.search).get('mode')==='drive'?'drive':'work';const day=new Date().getDay();
+const work=[
+{tag:'Inglês americano',title:'VOA Learning English',desc:'Notícias e aulas com vocabulário e fala mais lenta.',url:'https://learningenglish.voanews.com/'},
+{tag:'Vídeos e podcasts',title:'BBC Learning English',desc:'Aulas curtas de listening, vocabulário e pronúncia.',url:'https://www.youtube.com/user/bbclearningenglish'},
+{tag:'Conversação real',title:'Easy English',desc:'Entrevistas de rua com inglês autêntico e legendas.',url:'https://www.easyenglish.video/'}
+];
+const drive=[
+{tag:'Somente áudio',title:'VOA Learning English',desc:'Escolha Learning English Podcast e inicie antes de dirigir.',url:'https://learningenglish.voanews.com/'},
+{tag:'Podcast',title:'TED Talks Daily',desc:'Palestras em inglês sobre diversos temas.',url:'https://open.spotify.com/show/1VXcH8QHkjRcTCEd88U3ti'},
+{tag:'Áudio de aprendizagem',title:'BBC Learning English',desc:'Escolha um podcast curto antes de colocar o veículo em movimento.',url:'https://www.youtube.com/user/bbclearningenglish'}
+];
+const list=mode==='drive'?drive:work;document.getElementById('modeTitle').textContent=mode==='drive'?'🚗 Inglês enquanto dirige':'💼 Inglês enquanto trabalha';document.getElementById('modeText').textContent=mode==='drive'?'Use somente áudio. Não toque no celular nem responda exercícios enquanto estiver dirigindo.':'Escolha conteúdo leve que não exija olhar constantemente para a tela.';
+document.getElementById('recommendationTitle').textContent='Opções recomendadas para hoje';const box=document.getElementById('resources');[...list.slice(day%list.length),...list.slice(0,day%list.length)].forEach(r=>{box.innerHTML+=`<div class="resource-item"><span class="tag">${r.tag}</span><h3>${r.title}</h3><p class="muted">${r.desc}</p><a class="button secondary" target="_blank" rel="noopener" href="${r.url}">Abrir conteúdo externo</a></div>`});
+document.getElementById('instructions').innerHTML=(mode==='drive'?['Escolha o áudio antes de começar a dirigir.','Escute sem tentar anotar ou usar a tela.','Ao chegar, repita mentalmente três palavras que reconheceu.']:['Use fones em volume confortável.','Escute por 10 a 30 minutos durante tarefas administrativas.','Não se preocupe em entender tudo; procure reconhecer palavras.']).map(x=>'<li>'+x+'</li>').join('');
+</script></body></html>

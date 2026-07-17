@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meu Progresso</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.stat{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:16px;text-align:center}
+.stat strong{font-size:1.8rem;display:block;margin-top:6px}
+.skill{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:14px;margin:12px 0}
+.bar{height:14px;background:#e5e7eb;border-radius:999px;overflow:hidden}
+.fill{height:100%;background:#4f46e5;width:0}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+</style>
+</head>
+<body>
+<main class="page-shell">
+<a class="back-link" href="../index.html">← Voltar</a>
+<p class="eyebrow">English Career Coach</p>
+<h1>📊 Meu Progresso</h1>
+
+<section class="stats-grid">
+<div class="stat">XP<strong id="xp">0</strong></div>
+<div class="stat">Dias estudados<strong id="days">0</strong></div>
+<div class="stat">Sequência<strong id="streak">0</strong></div>
+<div class="stat">Nível<strong id="level">A1</strong></div>
+</section>
+
+<section class="module-card">
+<h2>Progresso por habilidade</h2>
+
+<div class="skill"><strong>Grammar</strong><div class="bar"><div class="fill" id="grammarBar"></div></div></div>
+<div class="skill"><strong>Speaking</strong><div class="bar"><div class="fill" id="speakingBar"></div></div></div>
+<div class="skill"><strong>Vocabulary</strong><div class="bar"><div class="fill" id="vocabularyBar"></div></div></div>
+<div class="skill"><strong>Conversation</strong><div class="bar"><div class="fill" id="conversationBar"></div></div></div>
+
+<div class="actions">
+<button class="button" id="studyToday">Marcar estudo de hoje</button>
+<button class="button" id="resetStats">Zerar estatísticas</button>
+</div>
+<p id="message"></p>
+</section>
+
+<script>
+const keys={
+ grammar:'ecc_grammar_v114',
+ speaking:'ecc_speaking_history_v114',
+ vocab:'ecc_vocab_learned_v114',
+ convo:'ecc_conversation_done_v114',
+ stats:'ecc_stats_v114'
+};
+
+function getJSON(k,fallback){
+ try{return JSON.parse(localStorage.getItem(k))||fallback}catch(e){return fallback}
+}
+
+function countObject(o){return Object.values(o||{}).filter(Boolean).length}
+
+function calculate(){
+ const grammar=getJSON(keys.grammar,{});
+ const speaking=getJSON(keys.speaking,[]);
+ const vocab=getJSON(keys.vocab,{});
+ const convo=getJSON(keys.convo,{});
+ const stats=getJSON(keys.stats,{days:[],xp:0});
+
+ const grammarPct=Math.min(100,Math.round((Object.keys(grammar).length/5)*100));
+ const speakingPct=Math.min(100,speaking.length*10);
+ const vocabPct=Math.min(100,countObject(vocab)*5);
+ const convoPct=Math.min(100,countObject(convo)*20);
+
+ document.getElementById('grammarBar').style.width=grammarPct+'%';
+ document.getElementById('speakingBar').style.width=speakingPct+'%';
+ document.getElementById('vocabularyBar').style.width=vocabPct+'%';
+ document.getElementById('conversationBar').style.width=convoPct+'%';
+
+ const earned=grammarPct+speakingPct+vocabPct+convoPct;
+ const xp=Math.max(stats.xp||0,earned);
+ document.getElementById('xp').textContent=xp;
+ document.getElementById('days').textContent=(stats.days||[]).length;
+
+ const sorted=[...(stats.days||[])].sort();
+ let streak=0;
+ let cursor=new Date();
+ cursor.setHours(0,0,0,0);
+ while(true){
+   const d=cursor.toISOString().slice(0,10);
+   if(sorted.includes(d)){streak++;cursor.setDate(cursor.getDate()-1)}
+   else break;
+ }
+ document.getElementById('streak').textContent=streak;
+ document.getElementById('level').textContent=xp>=300?'A2':'A1';
+}
+
+document.getElementById('studyToday').onclick=()=>{
+ const stats=getJSON(keys.stats,{days:[],xp:0});
+ const today=new Date().toISOString().slice(0,10);
+ if(!stats.days.includes(today)) stats.days.push(today);
+ stats.xp=(stats.xp||0)+10;
+ localStorage.setItem(keys.stats,JSON.stringify(stats));
+ document.getElementById('message').textContent='✅ Estudo de hoje registrado.';
+ calculate();
+};
+
+document.getElementById('resetStats').onclick=()=>{
+ if(confirm('Deseja zerar apenas as estatísticas desta versão?')){
+   localStorage.removeItem(keys.stats);
+   calculate();
+ }
+};
+
+calculate();
+</script>
+</main>
+</body>
+</html>

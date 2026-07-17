@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linha do Tempo de Estudos</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+.timeline-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.phase-card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:18px;box-shadow:0 6px 18px rgba(0,0,0,.05)}
+.phase-card h3{margin-top:0}
+.phase-tag{display:inline-block;padding:5px 10px;border-radius:999px;background:#eef2ff;font-size:.85rem;margin-bottom:10px}
+.progress-wrap{margin-top:14px}
+progress{width:100%;height:18px}
+.week-box{background:#f8fafc;border-left:4px solid #6366f1;padding:14px;margin-top:12px;border-radius:10px}
+</style>
+</head>
+<body>
+<main class="page-shell">
+<a class="back-link" href="../index.html">← Voltar</a>
+<p class="eyebrow">English Career Coach</p>
+<h1>🗓 Linha do Tempo até Junho de 2027</h1>
+
+<section class="module-card">
+<h2>Seu caminho</h2>
+<p>O plano combina inglês geral e inglês profissional desde o início. A prioridade continua sendo aprender a conversar em situações comuns, com exemplos aplicados à sua atuação jurídica e ao setor de energia renovável.</p>
+<div class="progress-wrap">
+<label for="overall"><strong>Progresso geral</strong></label>
+<progress id="overall" max="4" value="0"></progress>
+<p><span id="overallText">0</span>/4 fases concluídas</p>
+</div>
+</section>
+
+<section class="timeline-grid">
+
+<div class="phase-card">
+<span class="phase-tag">Fase 1</span>
+<h3>A1 — Fundamentos</h3>
+<p><strong>Julho a Setembro de 2026</strong></p>
+<ul>
+<li>Cumprimentos e apresentações</li>
+<li>Alfabeto, números, datas e horários</li>
+<li>Verb to Be e pronomes</li>
+<li>Frases simples do cotidiano</li>
+<li>Primeiros termos profissionais</li>
+</ul>
+<div class="week-box">
+<strong>Aplicação profissional:</strong><br>
+I am a lawyer.<br>
+This is a contract.<br>
+This is a solar project.
+</div>
+<label><input type="checkbox" class="phase" data-id="phase1"> Fase concluída</label>
+</div>
+
+<div class="phase-card">
+<span class="phase-tag">Fase 2</span>
+<h3>A2 — Conversação Básica</h3>
+<p><strong>Outubro de 2026 a Janeiro de 2027</strong></p>
+<ul>
+<li>Present Simple e Past Simple</li>
+<li>Perguntas e respostas</li>
+<li>Conversas em viagens e no trabalho</li>
+<li>E-mails profissionais simples</li>
+<li>Vocabulário imobiliário inicial</li>
+</ul>
+<div class="week-box">
+<strong>Aplicação profissional:</strong><br>
+The landowner signed the agreement.<br>
+We reviewed the property documents.
+</div>
+<label><input type="checkbox" class="phase" data-id="phase2"> Fase concluída</label>
+</div>
+
+<div class="phase-card">
+<span class="phase-tag">Fase 3</span>
+<h3>B1 — Inglês para o Trabalho</h3>
+<p><strong>Fevereiro a Abril de 2027</strong></p>
+<ul>
+<li>Reuniões e apresentações</li>
+<li>Relatórios e atualizações de projeto</li>
+<li>Negociações simples</li>
+<li>Due diligence fundiária</li>
+<li>Projetos solares, eólicos e BESS</li>
+</ul>
+<div class="week-box">
+<strong>Aplicação profissional:</strong><br>
+We identified a title risk.<br>
+The project needs an easement agreement.
+</div>
+<label><input type="checkbox" class="phase" data-id="phase3"> Fase concluída</label>
+</div>
+
+<div class="phase-card">
+<span class="phase-tag">Fase 4</span>
+<h3>B2 — Atuação Internacional</h3>
+<p><strong>Maio a Junho de 2027</strong></p>
+<ul>
+<li>Discussão de riscos jurídicos</li>
+<li>Reuniões em inglês</li>
+<li>Entrevistas internacionais</li>
+<li>Análise e resumo de contratos</li>
+<li>Apresentação de projetos</li>
+</ul>
+<div class="week-box">
+<strong>Aplicação profissional:</strong><br>
+The title chain presents a legal risk.<br>
+We recommend revising the lease clause.
+</div>
+<label><input type="checkbox" class="phase" data-id="phase4"> Fase concluída</label>
+</div>
+
+</section>
+
+<section class="module-card">
+<h2>Rotina semanal recomendada</h2>
+<table border="1" cellpadding="8" style="border-collapse:collapse;width:100%">
+<tr><th>Dia</th><th>Atividade</th></tr>
+<tr><td>Segunda</td><td>Grammar + Vocabulary</td></tr>
+<tr><td>Terça</td><td>Listening + Speaking</td></tr>
+<tr><td>Quarta</td><td>Reading + Modo Carreira</td></tr>
+<tr><td>Quinta</td><td>Writing + Grammar</td></tr>
+<tr><td>Sexta</td><td>Speaking + Revisão Inteligente</td></tr>
+<tr><td>Fim de semana</td><td>Revisão leve ou conteúdo livre</td></tr>
+</table>
+</section>
+
+<script>
+const boxes = [...document.querySelectorAll('.phase')];
+const key = 'ecc_timeline_v111';
+
+function loadProgress() {
+  const saved = JSON.parse(localStorage.getItem(key) || '{}');
+  let total = 0;
+
+  boxes.forEach(box => {
+    box.checked = !!saved[box.dataset.id];
+    if (box.checked) total++;
+  });
+
+  document.getElementById('overall').value = total;
+  document.getElementById('overallText').textContent = total;
+}
+
+boxes.forEach(box => {
+  box.addEventListener('change', () => {
+    const saved = JSON.parse(localStorage.getItem(key) || '{}');
+    saved[box.dataset.id] = box.checked;
+    localStorage.setItem(key, JSON.stringify(saved));
+    loadProgress();
+  });
+});
+
+loadProgress();
+</script>
+</main>
+</body>
+</html>

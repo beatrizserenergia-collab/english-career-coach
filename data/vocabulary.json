@@ -1,0 +1,92 @@
+[
+  {
+    "english": "Hello",
+    "portuguese": "Olá",
+    "category": "Cumprimentos",
+    "example": "Hello! How are you?"
+  },
+  {
+    "english": "Good morning",
+    "portuguese": "Bom dia",
+    "category": "Cumprimentos",
+    "example": "Good morning, everyone."
+  },
+  {
+    "english": "Contract",
+    "portuguese": "Contrato",
+    "category": "Jurídico",
+    "example": "Please review the contract."
+  },
+  {
+    "english": "Lawyer",
+    "portuguese": "Advogado(a)",
+    "category": "Jurídico",
+    "example": "I am a lawyer."
+  },
+  {
+    "english": "Property",
+    "portuguese": "Imóvel",
+    "category": "Imobiliário",
+    "example": "The property is rural."
+  },
+  {
+    "english": "Landowner",
+    "portuguese": "Proprietário rural",
+    "category": "Imobiliário",
+    "example": "The landowner signed."
+  },
+  {
+    "english": "Lease agreement",
+    "portuguese": "Contrato de arrendamento",
+    "category": "Imobiliário",
+    "example": "We prepared the lease agreement."
+  },
+  {
+    "english": "Solar farm",
+    "portuguese": "Parque solar",
+    "category": "Energia",
+    "example": "The solar farm is operational."
+  },
+  {
+    "english": "Wind farm",
+    "portuguese": "Parque eólico",
+    "category": "Energia",
+    "example": "The wind farm is expanding."
+  },
+  {
+    "english": "Battery",
+    "portuguese": "Sistema de baterias",
+    "category": "Energia",
+    "example": "The battery stores energy."
+  },
+  {
+    "english": "Meeting",
+    "portuguese": "Reunião",
+    "category": "Trabalho",
+    "example": "The meeting starts at nine."
+  },
+  {
+    "english": "Email",
+    "portuguese": "E-mail",
+    "category": "Trabalho",
+    "example": "I sent an email."
+  },
+  {
+    "english": "Document",
+    "portuguese": "Documento",
+    "category": "Trabalho",
+    "example": "The document is ready."
+  },
+  {
+    "english": "Review",
+    "portuguese": "Revisar",
+    "category": "Trabalho",
+    "example": "Let's review the file."
+  },
+  {
+    "english": "Sign",
+    "portuguese": "Assinar",
+    "category": "Trabalho",
+    "example": "Please sign here."
+  }
+]

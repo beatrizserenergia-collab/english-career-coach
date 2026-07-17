@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Listening | English Career Coach</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="page-shell listening-page">
+    <a class="back-link" href="../index.html">← Voltar ao dashboard</a>
+    <p class="eyebrow">English Career Coach</p>
+    <h1>🎧 Listening</h1>
+    <p class="muted">Treino progressivo para compreender conversas, reuniões, entrevistas e conteúdos profissionais.</p>
+
+    <section class="listening-summary">
+      <article class="stat-card">
+        <span>Sessões concluídas</span>
+        <strong id="completedSessions">0</strong>
+      </article>
+      <article class="stat-card">
+        <span>Minutos praticados</span>
+        <strong id="minutesListened">0</strong>
+      </article>
+      <article class="stat-card">
+        <span>Nível selecionado</span>
+        <strong id="currentLevelLabel">A2</strong>
+      </article>
+      <article class="stat-card">
+        <span>Meta semanal</span>
+        <strong>75 min</strong>
+      </article>
+    </section>
+
+    <section class="module-card">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Escolha sua trilha</p>
+          <h2>Nível de dificuldade</h2>
+        </div>
+      </div>
+      <div class="level-selector" id="levelSelector">
+        <button class="level-button active" data-level="A2" type="button">A2 — Base</button>
+        <button class="level-button" data-level="B1" type="button">B1 — Intermediário</button>
+        <button class="level-button" data-level="B2" type="button">B2 — Profissional</button>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Trilha recomendada</p>
+          <h2>Atividades de Listening</h2>
+        </div>
+      </div>
+      <div id="listeningActivities" class="listening-grid"></div>
+    </section>
+
+    <section class="module-card listening-method">
+      <h2>Método de 4 etapas</h2>
+      <div class="method-grid">
+        <div><strong>1. Escute</strong><p>Ouça uma vez sem legenda.</p></div>
+        <div><strong>2. Confirme</strong><p>Ouça novamente com transcrição.</p></div>
+        <div><strong>3. Anote</strong><p>Registre cinco palavras ou frases.</p></div>
+        <div><strong>4. Repita</strong><p>Imite duas frases em voz alta.</p></div>
+      </div>
+    </section>
+
+    <section class="module-card">
+      <h2>Registro da sessão</h2>
+      <p>Depois de estudar, registre quanto tempo você praticou e como foi sua compreensão.</p>
+      <form id="sessionForm" class="session-form">
+        <label>
+          Minutos praticados
+          <input id="sessionMinutes" type="number" min="5" max="180" value="15" required />
+        </label>
+        <label>
+          Compreensão
+          <select id="sessionUnderstanding">
+            <option value="25">Entendi pouco</option>
+            <option value="50">Entendi cerca da metade</option>
+            <option value="75">Entendi a maior parte</option>
+            <option value="100">Entendi quase tudo</option>
+          </select>
+        </label>
+        <button class="button" type="submit">Salvar sessão</button>
+      </form>
+      <p id="sessionMessage" class="success-message" aria-live="polite"></p>
+    </section>
+
+    <section class="module-card">
+      <h2>Histórico recente</h2>
+      <div id="listeningHistory" class="history-list"></div>
+    </section>
+  </main>
+
+  <script src="../js/listening.js"></script>
+</body>
+</html>

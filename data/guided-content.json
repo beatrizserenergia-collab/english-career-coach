@@ -1,0 +1,734 @@
+{
+  "Cores": {
+    "listening": "The blue folder is on the white desk.",
+    "listening_translation": "A pasta azul está sobre a mesa branca.",
+    "grammar": "The folders ___ blue.",
+    "grammar_translation": "As pastas são azuis.",
+    "grammar_options": [
+      "is",
+      "are",
+      "am"
+    ],
+    "grammar_answer": "are",
+    "grammar_explanations": {
+      "is": "“Is” é usado com sujeito singular. “Folders” está no plural, por isso usamos “are”.",
+      "are": "Correto. “Folders” está no plural, então o verbo correto é “are”.",
+      "am": "“Am” é usado apenas com o pronome “I”. Para “folders”, usamos “are”."
+    },
+    "vocab": [
+      {
+        "word": "blue",
+        "translation": "azul",
+        "example": "The folder is blue.",
+        "example_translation": "A pasta é azul."
+      },
+      {
+        "word": "white",
+        "translation": "branco",
+        "example": "The desk is white.",
+        "example_translation": "A mesa é branca."
+      },
+      {
+        "word": "color",
+        "translation": "cor",
+        "example": "What color is the document?",
+        "example_translation": "Qual é a cor do documento?"
+      }
+    ],
+    "speaking": "The blue folder is on the white desk.",
+    "speaking_translation": "A pasta azul está sobre a mesa branca.",
+    "conversation": [
+      [
+        "What color is the folder?",
+        "Qual é a cor da pasta?"
+      ],
+      [
+        "It is blue.",
+        "Ela é azul."
+      ],
+      [
+        "Where is it?",
+        "Onde ela está?"
+      ],
+      [
+        "It is on the desk.",
+        "Ela está sobre a mesa."
+      ]
+    ],
+    "listening_distractors": [
+      "A pasta branca está sobre a mesa azul.",
+      "A pasta azul está dentro da gaveta branca."
+    ]
+  },
+  "Supermercado": {
+    "listening": "I need milk, bread and fresh vegetables.",
+    "listening_translation": "Eu preciso de leite, pão e vegetais frescos.",
+    "grammar": "How ___ is this product?",
+    "grammar_translation": "Quanto custa este produto?",
+    "grammar_options": [
+      "many",
+      "much",
+      "some"
+    ],
+    "grammar_answer": "much",
+    "grammar_explanations": {
+      "many": "“Many” é usado com substantivos contáveis no plural. Para perguntar preço, usamos “How much”.",
+      "much": "Correto. “How much” é a estrutura usada para perguntar preço.",
+      "some": "“Some” indica quantidade indefinida e não completa uma pergunta sobre preço."
+    },
+    "vocab": [
+      {
+        "word": "aisle",
+        "translation": "corredor",
+        "example": "The rice is in aisle five.",
+        "example_translation": "O arroz está no corredor cinco."
+      },
+      {
+        "word": "checkout",
+        "translation": "caixa",
+        "example": "Please go to the checkout.",
+        "example_translation": "Por favor, vá ao caixa."
+      },
+      {
+        "word": "receipt",
+        "translation": "recibo",
+        "example": "Can I have the receipt?",
+        "example_translation": "Posso receber o recibo?"
+      }
+    ],
+    "speaking": "Excuse me, where can I find the bread?",
+    "speaking_translation": "Com licença, onde posso encontrar o pão?",
+    "conversation": [
+      [
+        "Can I help you?",
+        "Posso ajudar você?"
+      ],
+      [
+        "Yes, where is the bread?",
+        "Sim, onde está o pão?"
+      ],
+      [
+        "It is in aisle three.",
+        "Está no corredor três."
+      ],
+      [
+        "Thank you.",
+        "Obrigado."
+      ]
+    ],
+    "listening_distractors": [
+      "Eu preciso de arroz, carne e frutas frescas.",
+      "Eu comprei leite, pão e vegetais ontem."
+    ]
+  },
+  "Emoções": {
+    "listening": "She feels confident before the meeting.",
+    "listening_translation": "Ela se sente confiante antes da reunião.",
+    "grammar": "He ___ nervous today.",
+    "grammar_translation": "Ele se sente nervoso hoje.",
+    "grammar_options": [
+      "feel",
+      "feels",
+      "feeling"
+    ],
+    "grammar_answer": "feels",
+    "grammar_explanations": {
+      "feel": "Com “he”, no presente simples, acrescentamos “-s”: “feels”.",
+      "feels": "Correto. Com “he”, usamos “feels”.",
+      "feeling": "“Feeling” precisaria do auxiliar “is”: “He is feeling nervous”."
+    },
+    "vocab": [
+      {
+        "word": "confident",
+        "translation": "confiante",
+        "example": "I feel confident.",
+        "example_translation": "Eu me sinto confiante."
+      },
+      {
+        "word": "worried",
+        "translation": "preocupado",
+        "example": "She is worried.",
+        "example_translation": "Ela está preocupada."
+      },
+      {
+        "word": "excited",
+        "translation": "animado",
+        "example": "We are excited.",
+        "example_translation": "Nós estamos animados."
+      }
+    ],
+    "speaking": "I feel confident and prepared.",
+    "speaking_translation": "Eu me sinto confiante e preparada.",
+    "conversation": [
+      [
+        "How are you feeling?",
+        "Como você está se sentindo?"
+      ],
+      [
+        "I feel a little nervous.",
+        "Estou me sentindo um pouco nervosa."
+      ],
+      [
+        "You are well prepared.",
+        "Você está bem preparada."
+      ],
+      [
+        "Thank you.",
+        "Obrigada."
+      ]
+    ],
+    "listening_distractors": [
+      "Ela se sente nervosa depois da reunião.",
+      "Ela parece cansada antes da entrevista."
+    ]
+  },
+  "Entrevistas": {
+    "listening": "I have experience in contract management and land regularization.",
+    "listening_translation": "Tenho experiência em gestão de contratos e regularização fundiária.",
+    "grammar": "I ___ experience in contract management.",
+    "grammar_translation": "Eu tenho experiência em gestão de contratos.",
+    "grammar_options": [
+      "have",
+      "has",
+      "having"
+    ],
+    "grammar_answer": "have",
+    "grammar_explanations": {
+      "have": "Correto. Com o pronome “I”, usamos “have”.",
+      "has": "“Has” é usado com “he”, “she” ou “it”. Com “I”, usamos “have”.",
+      "having": "“Having” precisaria de outra estrutura. Aqui usamos o presente simples: “I have”."
+    },
+    "vocab": [
+      {
+        "word": "experience",
+        "translation": "experiência",
+        "example": "I have legal experience.",
+        "example_translation": "Tenho experiência jurídica."
+      },
+      {
+        "word": "strength",
+        "translation": "ponto forte",
+        "example": "Organization is one of my strengths.",
+        "example_translation": "Organização é um dos meus pontos fortes."
+      },
+      {
+        "word": "achievement",
+        "translation": "conquista",
+        "example": "This was an important achievement.",
+        "example_translation": "Esta foi uma conquista importante."
+      }
+    ],
+    "speaking": "I have experience in contract management.",
+    "speaking_translation": "Tenho experiência em gestão de contratos.",
+    "conversation": [
+      [
+        "Tell me about your experience.",
+        "Fale sobre sua experiência."
+      ],
+      [
+        "I work with contracts and land regularization.",
+        "Trabalho com contratos e regularização fundiária."
+      ],
+      [
+        "What is your main strength?",
+        "Qual é o seu principal ponto forte?"
+      ],
+      [
+        "I am organized and detail-oriented.",
+        "Sou organizada e atenta aos detalhes."
+      ]
+    ],
+    "listening_distractors": [
+      "Tenho experiência em reuniões e apresentações comerciais.",
+      "Estou procurando experiência em gestão de contratos."
+    ]
+  },
+  "Reuniões": {
+    "listening": "Could you clarify the deadline for this deliverable?",
+    "listening_translation": "Você poderia esclarecer o prazo para esta entrega?",
+    "grammar": "We ___ discuss the deadline today.",
+    "grammar_translation": "Nós precisamos discutir o prazo hoje.",
+    "grammar_options": [
+      "need to",
+      "needs to",
+      "needing"
+    ],
+    "grammar_answer": "need to",
+    "grammar_explanations": {
+      "need to": "Correto. Com “we”, usamos “need to” + verbo na forma base.",
+      "needs to": "“Needs to” é usado com “he”, “she” ou “it”.",
+      "needing": "“Needing” não completa corretamente esta frase no presente simples."
+    },
+    "vocab": [
+      {
+        "word": "deadline",
+        "translation": "prazo final",
+        "example": "The deadline is Friday.",
+        "example_translation": "O prazo final é sexta-feira."
+      },
+      {
+        "word": "agenda",
+        "translation": "pauta",
+        "example": "The item is on the agenda.",
+        "example_translation": "O item está na pauta."
+      },
+      {
+        "word": "deliverable",
+        "translation": "entrega",
+        "example": "This deliverable is urgent.",
+        "example_translation": "Esta entrega é urgente."
+      }
+    ],
+    "speaking": "Could you clarify the deadline?",
+    "speaking_translation": "Você poderia esclarecer o prazo?",
+    "conversation": [
+      [
+        "Can we review the agenda?",
+        "Podemos revisar a pauta?"
+      ],
+      [
+        "Yes, the first item is the deadline.",
+        "Sim, o primeiro item é o prazo."
+      ],
+      [
+        "When is the deliverable due?",
+        "Quando a entrega deve ser concluída?"
+      ],
+      [
+        "It is due next Friday.",
+        "Ela deve ser concluída na próxima sexta-feira."
+      ]
+    ],
+    "listening_distractors": [
+      "Você poderia confirmar o local desta reunião?",
+      "Você pode alterar o prazo desta entrega?"
+    ]
+  },
+  "Contratos": {
+    "listening": "The parties are reviewing the contract clauses.",
+    "listening_translation": "As partes estão revisando as cláusulas do contrato.",
+    "grammar": "The agreement ___ signed yesterday.",
+    "grammar_translation": "O acordo foi assinado ontem.",
+    "grammar_options": [
+      "was",
+      "were",
+      "is"
+    ],
+    "grammar_answer": "was",
+    "grammar_explanations": {
+      "was": "Correto. “Agreement” é singular e “yesterday” indica passado.",
+      "were": "“Were” seria usado com sujeito plural.",
+      "is": "“Is” está no presente, mas “yesterday” exige passado."
+    },
+    "vocab": [
+      {
+        "word": "clause",
+        "translation": "cláusula",
+        "example": "This clause defines the deadline.",
+        "example_translation": "Esta cláusula define o prazo."
+      },
+      {
+        "word": "agreement",
+        "translation": "acordo",
+        "example": "The parties signed the agreement.",
+        "example_translation": "As partes assinaram o acordo."
+      },
+      {
+        "word": "breach",
+        "translation": "descumprimento",
+        "example": "The delay may be a breach.",
+        "example_translation": "O atraso pode ser um descumprimento."
+      }
+    ],
+    "speaking": "We need to review the contract before signing.",
+    "speaking_translation": "Precisamos revisar o contrato antes de assinar.",
+    "conversation": [
+      [
+        "Have you reviewed the agreement?",
+        "Você revisou o acordo?"
+      ],
+      [
+        "Yes, but one clause needs revision.",
+        "Sim, mas uma cláusula precisa de revisão."
+      ],
+      [
+        "Which clause?",
+        "Qual cláusula?"
+      ],
+      [
+        "The termination clause.",
+        "A cláusula de rescisão."
+      ]
+    ],
+    "listening_distractors": [
+      "As partes assinaram todas as cláusulas do contrato.",
+      "Os advogados estão preparando um novo acordo."
+    ]
+  },
+  "Reuniões profissionais": {
+    "listening": "Could you clarify the deadline for this deliverable?",
+    "listening_translation": "Você poderia esclarecer o prazo para esta entrega?",
+    "grammar": "We ___ discuss the deadline today.",
+    "grammar_translation": "Nós precisamos discutir o prazo hoje.",
+    "grammar_options": [
+      "need to",
+      "needs to",
+      "needing"
+    ],
+    "grammar_answer": "need to",
+    "grammar_explanations": {
+      "need to": "Correto. Com “we”, usamos “need to” + verbo na forma base.",
+      "needs to": "“Needs to” é usado com “he”, “she” ou “it”.",
+      "needing": "“Needing” não completa corretamente esta frase no presente simples."
+    },
+    "vocab": [
+      {
+        "word": "deadline",
+        "translation": "prazo final",
+        "example": "The deadline is Friday.",
+        "example_translation": "O prazo final é sexta-feira."
+      },
+      {
+        "word": "agenda",
+        "translation": "pauta",
+        "example": "The item is on the agenda.",
+        "example_translation": "O item está na pauta."
+      },
+      {
+        "word": "deliverable",
+        "translation": "entrega",
+        "example": "This deliverable is urgent.",
+        "example_translation": "Esta entrega é urgente."
+      }
+    ],
+    "speaking": "Could you clarify the deadline?",
+    "speaking_translation": "Você poderia esclarecer o prazo?",
+    "conversation": [
+      [
+        "Can we review the agenda?",
+        "Podemos revisar a pauta?"
+      ],
+      [
+        "Yes, the first item is the deadline.",
+        "Sim, o primeiro item é o prazo."
+      ],
+      [
+        "When is the deliverable due?",
+        "Quando a entrega deve ser concluída?"
+      ],
+      [
+        "It is due next Friday.",
+        "Ela deve ser concluída na próxima sexta-feira."
+      ]
+    ],
+    "listening_distractors": [
+      "A frase apresenta uma situação profissional semelhante, mas muda o objetivo principal.",
+      "A frase mantém o tema de trabalho, porém altera a ação ou o prazo."
+    ]
+  },
+  "Compliance": {
+    "listening": "The parties are reviewing the contract clauses.",
+    "listening_translation": "As partes estão revisando as cláusulas do contrato.",
+    "grammar": "The agreement ___ signed yesterday.",
+    "grammar_translation": "O acordo foi assinado ontem.",
+    "grammar_options": [
+      "was",
+      "were",
+      "is"
+    ],
+    "grammar_answer": "was",
+    "grammar_explanations": {
+      "was": "Correto. “Agreement” é singular e “yesterday” indica passado.",
+      "were": "“Were” seria usado com sujeito plural.",
+      "is": "“Is” está no presente, mas “yesterday” exige passado."
+    },
+    "vocab": [
+      {
+        "word": "clause",
+        "translation": "cláusula",
+        "example": "This clause defines the deadline.",
+        "example_translation": "Esta cláusula define o prazo."
+      },
+      {
+        "word": "agreement",
+        "translation": "acordo",
+        "example": "The parties signed the agreement.",
+        "example_translation": "As partes assinaram o acordo."
+      },
+      {
+        "word": "breach",
+        "translation": "descumprimento",
+        "example": "The delay may be a breach.",
+        "example_translation": "O atraso pode ser um descumprimento."
+      }
+    ],
+    "speaking": "We need to review the contract before signing.",
+    "speaking_translation": "Precisamos revisar o contrato antes de assinar.",
+    "conversation": [
+      [
+        "Have you reviewed the agreement?",
+        "Você revisou o acordo?"
+      ],
+      [
+        "Yes, but one clause needs revision.",
+        "Sim, mas uma cláusula precisa de revisão."
+      ],
+      [
+        "Which clause?",
+        "Qual cláusula?"
+      ],
+      [
+        "The termination clause.",
+        "A cláusula de rescisão."
+      ]
+    ],
+    "listening_distractors": [
+      "A frase apresenta uma situação profissional semelhante, mas muda o objetivo principal.",
+      "A frase mantém o tema de trabalho, porém altera a ação ou o prazo."
+    ]
+  },
+  "Energia renovável": {
+    "listening": "I have experience in contract management and land regularization.",
+    "listening_translation": "Tenho experiência em gestão de contratos e regularização fundiária.",
+    "grammar": "I ___ experience in contract management.",
+    "grammar_translation": "Eu tenho experiência em gestão de contratos.",
+    "grammar_options": [
+      "have",
+      "has",
+      "having"
+    ],
+    "grammar_answer": "have",
+    "grammar_explanations": {
+      "have": "Correto. Com o pronome “I”, usamos “have”.",
+      "has": "“Has” é usado com “he”, “she” ou “it”. Com “I”, usamos “have”.",
+      "having": "“Having” precisaria de outra estrutura. Aqui usamos o presente simples: “I have”."
+    },
+    "vocab": [
+      {
+        "word": "experience",
+        "translation": "experiência",
+        "example": "I have legal experience.",
+        "example_translation": "Tenho experiência jurídica."
+      },
+      {
+        "word": "strength",
+        "translation": "ponto forte",
+        "example": "Organization is one of my strengths.",
+        "example_translation": "Organização é um dos meus pontos fortes."
+      },
+      {
+        "word": "achievement",
+        "translation": "conquista",
+        "example": "This was an important achievement.",
+        "example_translation": "Esta foi uma conquista importante."
+      }
+    ],
+    "speaking": "I have experience in contract management.",
+    "speaking_translation": "Tenho experiência em gestão de contratos.",
+    "conversation": [
+      [
+        "Tell me about your experience.",
+        "Fale sobre sua experiência."
+      ],
+      [
+        "I work with contracts and land regularization.",
+        "Trabalho com contratos e regularização fundiária."
+      ],
+      [
+        "What is your main strength?",
+        "Qual é o seu principal ponto forte?"
+      ],
+      [
+        "I am organized and detail-oriented.",
+        "Sou organizada e atenta aos detalhes."
+      ]
+    ],
+    "listening_distractors": [
+      "A frase apresenta uma situação profissional semelhante, mas muda o objetivo principal.",
+      "A frase mantém o tema de trabalho, porém altera a ação ou o prazo."
+    ]
+  },
+  "Regularização fundiária": {
+    "listening": "I have experience in contract management and land regularization.",
+    "listening_translation": "Tenho experiência em gestão de contratos e regularização fundiária.",
+    "grammar": "I ___ experience in contract management.",
+    "grammar_translation": "Eu tenho experiência em gestão de contratos.",
+    "grammar_options": [
+      "have",
+      "has",
+      "having"
+    ],
+    "grammar_answer": "have",
+    "grammar_explanations": {
+      "have": "Correto. Com o pronome “I”, usamos “have”.",
+      "has": "“Has” é usado com “he”, “she” ou “it”. Com “I”, usamos “have”.",
+      "having": "“Having” precisaria de outra estrutura. Aqui usamos o presente simples: “I have”."
+    },
+    "vocab": [
+      {
+        "word": "experience",
+        "translation": "experiência",
+        "example": "I have legal experience.",
+        "example_translation": "Tenho experiência jurídica."
+      },
+      {
+        "word": "strength",
+        "translation": "ponto forte",
+        "example": "Organization is one of my strengths.",
+        "example_translation": "Organização é um dos meus pontos fortes."
+      },
+      {
+        "word": "achievement",
+        "translation": "conquista",
+        "example": "This was an important achievement.",
+        "example_translation": "Esta foi uma conquista importante."
+      }
+    ],
+    "speaking": "I have experience in contract management.",
+    "speaking_translation": "Tenho experiência em gestão de contratos.",
+    "conversation": [
+      [
+        "Tell me about your experience.",
+        "Fale sobre sua experiência."
+      ],
+      [
+        "I work with contracts and land regularization.",
+        "Trabalho com contratos e regularização fundiária."
+      ],
+      [
+        "What is your main strength?",
+        "Qual é o seu principal ponto forte?"
+      ],
+      [
+        "I am organized and detail-oriented.",
+        "Sou organizada e atenta aos detalhes."
+      ]
+    ],
+    "listening_distractors": [
+      "A frase apresenta uma situação profissional semelhante, mas muda o objetivo principal.",
+      "A frase mantém o tema de trabalho, porém altera a ação ou o prazo."
+    ]
+  },
+  "E-mails profissionais": {
+    "listening": "Could you clarify the deadline for this deliverable?",
+    "listening_translation": "Você poderia esclarecer o prazo para esta entrega?",
+    "grammar": "We ___ discuss the deadline today.",
+    "grammar_translation": "Nós precisamos discutir o prazo hoje.",
+    "grammar_options": [
+      "need to",
+      "needs to",
+      "needing"
+    ],
+    "grammar_answer": "need to",
+    "grammar_explanations": {
+      "need to": "Correto. Com “we”, usamos “need to” + verbo na forma base.",
+      "needs to": "“Needs to” é usado com “he”, “she” ou “it”.",
+      "needing": "“Needing” não completa corretamente esta frase no presente simples."
+    },
+    "vocab": [
+      {
+        "word": "deadline",
+        "translation": "prazo final",
+        "example": "The deadline is Friday.",
+        "example_translation": "O prazo final é sexta-feira."
+      },
+      {
+        "word": "agenda",
+        "translation": "pauta",
+        "example": "The item is on the agenda.",
+        "example_translation": "O item está na pauta."
+      },
+      {
+        "word": "deliverable",
+        "translation": "entrega",
+        "example": "This deliverable is urgent.",
+        "example_translation": "Esta entrega é urgente."
+      }
+    ],
+    "speaking": "Could you clarify the deadline?",
+    "speaking_translation": "Você poderia esclarecer o prazo?",
+    "conversation": [
+      [
+        "Can we review the agenda?",
+        "Podemos revisar a pauta?"
+      ],
+      [
+        "Yes, the first item is the deadline.",
+        "Sim, o primeiro item é o prazo."
+      ],
+      [
+        "When is the deliverable due?",
+        "Quando a entrega deve ser concluída?"
+      ],
+      [
+        "It is due next Friday.",
+        "Ela deve ser concluída na próxima sexta-feira."
+      ]
+    ],
+    "listening_distractors": [
+      "A frase apresenta uma situação profissional semelhante, mas muda o objetivo principal.",
+      "A frase mantém o tema de trabalho, porém altera a ação ou o prazo."
+    ]
+  },
+  "Negociação": {
+    "listening": "Could you clarify the deadline for this deliverable?",
+    "listening_translation": "Você poderia esclarecer o prazo para esta entrega?",
+    "grammar": "We ___ discuss the deadline today.",
+    "grammar_translation": "Nós precisamos discutir o prazo hoje.",
+    "grammar_options": [
+      "need to",
+      "needs to",
+      "needing"
+    ],
+    "grammar_answer": "need to",
+    "grammar_explanations": {
+      "need to": "Correto. Com “we”, usamos “need to” + verbo na forma base.",
+      "needs to": "“Needs to” é usado com “he”, “she” ou “it”.",
+      "needing": "“Needing” não completa corretamente esta frase no presente simples."
+    },
+    "vocab": [
+      {
+        "word": "deadline",
+        "translation": "prazo final",
+        "example": "The deadline is Friday.",
+        "example_translation": "O prazo final é sexta-feira."
+      },
+      {
+        "word": "agenda",
+        "translation": "pauta",
+        "example": "The item is on the agenda.",
+        "example_translation": "O item está na pauta."
+      },
+      {
+        "word": "deliverable",
+        "translation": "entrega",
+        "example": "This deliverable is urgent.",
+        "example_translation": "Esta entrega é urgente."
+      }
+    ],
+    "speaking": "Could you clarify the deadline?",
+    "speaking_translation": "Você poderia esclarecer o prazo?",
+    "conversation": [
+      [
+        "Can we review the agenda?",
+        "Podemos revisar a pauta?"
+      ],
+      [
+        "Yes, the first item is the deadline.",
+        "Sim, o primeiro item é o prazo."
+      ],
+      [
+        "When is the deliverable due?",
+        "Quando a entrega deve ser concluída?"
+      ],
+      [
+        "It is due next Friday.",
+        "Ela deve ser concluída na próxima sexta-feira."
+      ]
+    ],
+    "listening_distractors": [
+      "A frase apresenta uma situação profissional semelhante, mas muda o objetivo principal.",
+      "A frase mantém o tema de trabalho, porém altera a ação ou o prazo."
+    ]
+  }
+}

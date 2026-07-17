@@ -1,0 +1,80 @@
+{
+  "title": "Aula diária guiada",
+  "estimatedMinutes": 45,
+  "steps": [
+    {
+      "id": "listening",
+      "title": "Listening",
+      "icon": "🎧",
+      "instruction": "Ouça a frase em inglês americano e responda à pergunta.",
+      "english": "We are reviewing the lease agreement.",
+      "translation": "Nós estamos revisando o contrato de arrendamento.",
+      "question": "What are they reviewing?",
+      "options": [
+        "The lease agreement",
+        "The solar panels",
+        "The meeting room"
+      ],
+      "answer": "The lease agreement",
+      "explanation": "A frase diz que eles estão revisando o contrato de arrendamento."
+    },
+    {
+      "id": "grammar",
+      "title": "Grammar",
+      "icon": "🧠",
+      "instruction": "Complete a frase corretamente.",
+      "english": "We ___ reviewing the contract.",
+      "translation": "Nós estamos revisando o contrato.",
+      "question": "Qual opção completa a frase?",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "answer": "are",
+      "explanation": "Usamos “are” com o pronome “we”."
+    },
+    {
+      "id": "vocabulary",
+      "title": "Vocabulary",
+      "icon": "📚",
+      "instruction": "Aprenda a palavra e selecione o significado correto.",
+      "english": "landowner",
+      "translation": "proprietário de terra",
+      "question": "What does “landowner” mean?",
+      "options": [
+        "Proprietário de terra",
+        "Advogado",
+        "Engenheiro"
+      ],
+      "answer": "Proprietário de terra",
+      "explanation": "Landowner é a pessoa proprietária de uma área de terra."
+    },
+    {
+      "id": "speaking",
+      "title": "Speaking",
+      "icon": "🎤",
+      "instruction": "Ouça e repita a frase. Depois marque a atividade como concluída.",
+      "english": "I work on renewable energy projects.",
+      "translation": "Eu trabalho em projetos de energia renovável.",
+      "question": "",
+      "options": [],
+      "answer": "",
+      "explanation": "Fale devagar, separando bem “renewable energy projects”."
+    },
+    {
+      "id": "flashcards",
+      "title": "Flashcards e revisão",
+      "icon": "🃏",
+      "instruction": "Revise as palavras da aula antes de concluir.",
+      "english": "contract — lease agreement — landowner",
+      "translation": "contrato — contrato de arrendamento — proprietário de terra",
+      "question": "Você revisou as palavras de hoje?",
+      "options": [
+        "Sim, revisei"
+      ],
+      "answer": "Sim, revisei",
+      "explanation": "A revisão no mesmo dia ajuda a fixar o vocabulário."
+    }
+  ]
+}

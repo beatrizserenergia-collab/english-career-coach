@@ -1,0 +1,92 @@
+[
+  {
+    "word": "Agreement",
+    "translation": "Acordo ou contrato",
+    "example": "The parties signed the agreement.",
+    "category": "Contracts"
+  },
+  {
+    "word": "Clause",
+    "translation": "Cláusula",
+    "example": "This clause defines the payment terms.",
+    "category": "Contracts"
+  },
+  {
+    "word": "Deadline",
+    "translation": "Prazo",
+    "example": "The deadline is next Friday.",
+    "category": "Work"
+  },
+  {
+    "word": "Compliance",
+    "translation": "Conformidade",
+    "example": "The company follows strict compliance rules.",
+    "category": "Legal"
+  },
+  {
+    "word": "Land regularization",
+    "translation": "Regularização fundiária",
+    "example": "She works with land regularization projects.",
+    "category": "Real Estate"
+  },
+  {
+    "word": "Due diligence",
+    "translation": "Auditoria ou análise prévia",
+    "example": "The legal team completed the due diligence.",
+    "category": "Legal"
+  },
+  {
+    "word": "Breach of contract",
+    "translation": "Descumprimento contratual",
+    "example": "The delay may constitute a breach of contract.",
+    "category": "Contracts"
+  },
+  {
+    "word": "Property title",
+    "translation": "Título de propriedade",
+    "example": "We reviewed the property title.",
+    "category": "Real Estate"
+  },
+  {
+    "word": "Amendment",
+    "translation": "Aditivo ou alteração contratual",
+    "example": "The parties approved an amendment.",
+    "category": "Contracts"
+  },
+  {
+    "word": "Stakeholder",
+    "translation": "Parte interessada",
+    "example": "All stakeholders joined the meeting.",
+    "category": "Work"
+  },
+  {
+    "word": "Renewable energy",
+    "translation": "Energia renovável",
+    "example": "The project focuses on renewable energy.",
+    "category": "Energy"
+  },
+  {
+    "word": "Legal opinion",
+    "translation": "Parecer jurídico",
+    "example": "The client requested a legal opinion.",
+    "category": "Legal"
+  },
+  {
+    "word": "Registry office",
+    "translation": "Cartório",
+    "example": "The document was filed at the registry office.",
+    "category": "Real Estate"
+  },
+  {
+    "word": "Risk assessment",
+    "translation": "Avaliação de riscos",
+    "example": "We prepared a contractual risk assessment.",
+    "category": "Work"
+  },
+  {
+    "word": "Confidentiality",
+    "translation": "Confidencialidade",
+    "example": "The NDA protects confidentiality.",
+    "category": "Legal"
+  }
+]

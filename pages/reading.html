@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reading</title><link rel="stylesheet" href="../style.css"></head><body><main class="page-shell">
+<a class="back-link" href="../index.html">← Voltar</a>
+<p class="eyebrow">English Career Coach</p>
+<h1>📚 Reading</h1>
+<p class="muted">Leitura diária focada na sua carreira.</p>
+
+<section class="module-card">
+<h2>Trilhas</h2>
+<ul>
+<li>🌱 A2 — textos curtos</li>
+<li>📈 B1 — notícias e e-mails</li>
+<li>💼 B2 — contratos, mercado imobiliário e negócios</li>
+</ul>
+</section>
+
+<section class="module-card">
+<h2>Conteúdos gratuitos</h2>
+<ul>
+<li><a class="external-link" target="_blank" href="https://learnenglish.britishcouncil.org/skills/reading">British Council Reading ↗</a></li>
+<li><a class="external-link" target="_blank" href="https://www.bbc.com/news/business">BBC Business ↗</a></li>
+<li><a class="external-link" target="_blank" href="https://www.reuters.com/business/">Reuters Business ↗</a></li>
+</ul>
+</section>
+
+<section class="module-card">
+<h2>Checklist da leitura</h2>
+<label><input type="checkbox" class="readcheck"> Li o texto inteiro</label><br>
+<label><input type="checkbox" class="readcheck"> Aprendi 5 palavras novas</label><br>
+<label><input type="checkbox" class="readcheck"> Fiz um resumo em inglês</label>
+<p id="readingProgress" class="success-message"></p>
+</section>
+
+<script>
+const k='ecc_reading_v15';
+const c=[...document.querySelectorAll('.readcheck')];
+const d=JSON.parse(localStorage.getItem(k)||'{}');
+c.forEach((x,i)=>{x.checked=!!d[i];x.onchange=()=>{d[i]=x.checked;localStorage.setItem(k,JSON.stringify(d));upd();};});
+function upd(){const n=c.filter(x=>x.checked).length;document.getElementById('readingProgress').textContent=`${n}/3 tarefas concluídas`; }
+upd();
+</script>
+</main></body></html>
